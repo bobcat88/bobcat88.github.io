@@ -577,6 +577,62 @@ function buildOfferProfile(raw, meta, curLang) {
   const isArkeaDataIa = /cr[ée]dit mutuel ark[ée]a/i.test(raw)
     && /consultant interne/i.test(raw)
     && /strat[ée]gie data\s*&\s*ia/i.test(raw);
+  const isThalesSonarPmo = /thales/i.test(raw) && /pmo/i.test(raw) && /sonar/i.test(raw);
+  if (isThalesSonarPmo) {
+    return {
+      title: "PMO Projets Expérimenté - Systèmes Sonar",
+      fileSlug: "PMOProjetsSonar",
+      summary: "PMO senior déjà opérationnel sur les outils Thales : SAP, Primavera P6, RiskX, QDV, utilisés en production sur un portefeuille Défense de plus de 50 offres jusqu'à 1Md€. Je structure les projets (PBS/WBS/OBS, planning, RAM), fiabilise les risques et opportunités, consolide les budgets avec le contrôle financier et outille le reporting jusqu'aux tableaux de bord mensuels.",
+      brand: "Projets structurés, risques maîtrisés, budgets consolidés, reporting fiable.",
+      letterHook: "Je connais déjà le site de Brest et les outils PMO de Thales : SAP, Primavera, RiskX et QDV, utilisés en production sur un portefeuille de plus de 50 offres et des budgets jusqu'à un milliard d'euros. Le poste de PMO Projets Expérimenté sur les systèmes sonar correspond directement à ce que j'ai déjà pratiqué.",
+      letterFit: "Chez Thales ISR, j'ai soutenu 4 Bid Managers sur un portefeuille Défense multi-milieux de plus de 50 offres : structuration des devis et des plannings (templates QDV, dépendances, chemin critique), animation des revues de risques et opportunités (ROR) avec experts techniques, achats et finance, consolidation des coûts RC/NRC en lien avec le contrôle financier, et reporting jusqu'au CODIR. J'ai aussi une pratique internationale forte (7 ans en Asie, anglais courant, RFI/RFP avec clients et fournisseurs étrangers).",
+      letterValue: "Je n'ai pas encore travaillé spécifiquement le domaine sonar ou la guerre des mines, mais la méthode PMO que je mobilise est directement transposable : structurer un projet (PBS/WBS/OBS, RAM), fiabiliser les risques et opportunités, consolider budgets et coûts, et rendre l'avancement lisible aux parties prenantes via des tableaux de bord.",
+      experienceIds: ["thales", "arkea", "shuhan", "epsi"],
+      passionProjectIds: ["datahealth", "personal-scripts-automation"],
+      metrics: [
+        [">1 Md€", "Portefeuille Défense piloté, budgets RC/NRC", "Thales ISR"],
+        ["3h -> 15 min", "Industrialisation gestion des risques (ROR)", "Thales ISR"],
+        ["SAP / Primavera / RiskX", "Outils PMO déjà maîtrisés en production", "Thales ISR"],
+        ["7 ans", "International, anglais courant, RFI/RFP", "Asie"]
+      ],
+      skillGroups: [
+        ["PMO & structuration", ["PBS / WBS / OBS", "Planning & RAM", "Templates QDV, chemin critique", "Jalons & dépendances"]],
+        ["Pilotage financier", ["Coûts RC / NRC", "Consolidation budgets", "Contrôle financier", "Fixed Price / Cost-Plus"]],
+        ["Risques & reporting", ["Revues risques et opportunités (ROR)", "Tableaux de bord mensuels", "PowerBI", "Coordination Work Package Managers"]],
+        ["Outillage", ["SAP", "Primavera P6", "RiskX", "MS Project", "QDV"]],
+        ["International & Défense", ["Anglais C1-C2", "RFI / RFP international", "Besoin de Savoir", "Contraintes export"]]
+      ],
+      experienceOverrides: {
+        thales: {
+          role: "PMO & Support Bid Management | Structuration, risques, outillage SAP/Primavera/RiskX",
+          context: "Thales ISR Brest : portefeuille Défense multi-milieux, structuration projet, risques et opportunités, budgets RC/NRC, reporting CODIR.",
+          stack: ["SAP", "Primavera P6", "RiskX", "QDV", "PBS / WBS / OBS", "RC / NRC"],
+          bullets: [
+            "Support à 4 Bid Managers sur un portefeuille de +50 offres Défense, budgets jusqu'à >1Md€ : structuration des devis, plannings et chemin critique dans QDV/MS Project.",
+            "Animation des revues de risques et opportunités (ROR) avec experts techniques, achats et finance ; industrialisation Excel/VBA : 3h -> 15 min par offre (-92%).",
+            "Consolidation des coûts RC/NRC en coordination avec le contrôle financier, reporting PowerBI et RETEX stratégique livré au CODIR DMS France."
+          ]
+        },
+        arkea: {
+          context: "Structuration d'un cadre commun de pilotage : référentiels, KPI, jalons, comités, outillage et adoption par les équipes métier.",
+          bullets: [
+            "Application PMO sur mesure (Google Apps Script) : Kanban, KPI, jalons, alertes et tableaux de bord centralisant les arbitrages.",
+            "Clarification des rôles, jalons et arbitrages pour rendre les initiatives pilotables par les métiers et la gouvernance.",
+            "Gain capacitaire PMO de 440 à 2760 h/an par l'industrialisation du reporting et des comptes rendus."
+          ]
+        },
+        shuhan: {
+          role: "Responsable développement international | Environnement industriel",
+          context: "Industrie et fournisseurs internationaux : coordination commerciale, appels d'offres, anglais quotidien et management multiculturel.",
+          bullets: [
+            "Pilotage export et appels d'offres SAP Ariba dans un contexte industriel international, poste exercé 100% en anglais.",
+            "Management d'une équipe multiculturelle de 5 personnes et coordination d'interlocuteurs multi-pays.",
+            "Part export portée de 5% à 20% du chiffre d'affaires, soit environ 15M$ en 2019."
+          ]
+        }
+      }
+    };
+  }
   if (isThalesConfigDelivery) {
     return {
       title: "Responsable Projet & Delivery - Configuration Management",
