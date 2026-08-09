@@ -55,11 +55,21 @@ Tailored job applications **NEVER** live in this public repo (served via GitHub 
 `.gitignore` must keep a **bare** `application` line. `application/` (trailing slash) only matches a real dir and would fail to ignore the symlink → leaks private data.
 
 ### Symlink (recreate if missing / fresh clone)
+
+**Windows warning:** Git-Bash's `ln -s` can silently fall back to a full recursive copy instead of erroring — no warning, exit code 0. Verify with `Get-Item application | Select-Object LinkType,Attributes`; it must show `LinkType: SymbolicLink` and `Attributes` containing `ReparsePoint`, not plain `Directory`. This happened on 2026-08-09.
+
+macOS/Linux:
 ```bash
 cd bobcat88.github.io
 ln -s ../career-applications application   # sibling repos under Projects/CV/
 git check-ignore application               # must print: application
 ```
+
+Windows (PowerShell, not Git-Bash):
+```powershell
+New-Item -ItemType SymbolicLink -Path "application" -Target "..\career-applications"
+```
+
 Relative target (`../career-applications`) so both repos move together. Full rule + the parallel rule in `CLAUDE.md` and `career-applications/AGENTS.md`.
 
 ## Beads routing rule

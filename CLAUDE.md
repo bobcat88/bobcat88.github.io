@@ -64,7 +64,7 @@ Positioning the site must express: *"J'aide les organisations à reprendre le co
 - `300 Entities/Projects/Portfolio - Condensed Knowledge.md`
 - `400 Resources/Tech/Mandatory AI Development Stack.md`
 
-Vault root: `/home/_johan/Documents/Borg/`. Shared fallback: `/home/_johan/Documents/Borg/AI-Agents/_shared/`.
+Vault root: `/home/_johan/Documents/Borg/`. Shared fallback: `/home/_johan/Documents/Borg/AI-Agents/_shared/`. **On this Windows machine** the vault ("SecondBrain") is mounted locally at `D:\Second Brain\` — same structure, substitute when the WSL path isn't reachable.
 
 ## MCP Rules
 
@@ -105,7 +105,12 @@ Tailored job applications **NEVER** live in this public repo. This repo is serve
 
 Never commit `application/` to this repo. `.gitignore` contains a **bare** `application` line — it must stay bare: `application/` (trailing slash) only matches a real directory and would **fail to ignore the symlink**, leaking private data.
 
+> [!WARNING]
+> **On Windows, `ln -s` in Git-Bash cannot be trusted.** It can silently fall back to a full recursive **copy** instead of erroring when it lacks symlink privilege — no error, no warning, exit code 0, just a real directory where a symlink was expected. This happened on 2026-08-09: `application/` became a disconnected copy of `career-applications` sitting inside this public repo, invisible to git only via `.gitignore` — not because it was actually absent from the working tree. **Always verify** with `Get-Item application | Select-Object LinkType,Attributes`: it must show `LinkType: SymbolicLink` and `Attributes` containing `ReparsePoint`. If it shows plain `Directory`, delete it (after confirming the sibling `career-applications` has everything — `diff -rq --exclude=.git application ../career-applications`) and recreate it properly.
+
 ### Recreate the symlink (if missing)
+
+macOS/Linux:
 ```bash
 cd bobcat88.github.io
 ln -s ../career-applications application     # repos are siblings under Projects/CV/
@@ -113,12 +118,22 @@ git check-ignore application                 # must print: application
 git status --porcelain | grep application    # must print nothing (ignored)
 ```
 
+Windows (PowerShell — not Git-Bash):
+```powershell
+cd bobcat88.github.io
+New-Item -ItemType SymbolicLink -Path "application" -Target "..\career-applications"
+Get-Item application | Select-Object LinkType, Target, Attributes   # must show SymbolicLink / ReparsePoint
+```
+If `New-Item` errors on privilege, enable Windows Developer Mode (Settings → Privacy & Security → For developers) or run elevated. Do not fall back to a plain copy.
+
 ### Fresh clone / new machine
 ```bash
 git clone https://github.com/bobcat88/bobcat88.github.io.git
 git clone https://github.com/bobcat88/career-applications.git   # private
 cd bobcat88.github.io && ln -s ../career-applications application
 ```
+On Windows, use the PowerShell `New-Item -ItemType SymbolicLink` command above instead of the last line.
+
 The symlink target is **relative** (`../career-applications`) so both repos move together safely. Mirror of this rule lives in `career-applications/CLAUDE.md`.
 
 
