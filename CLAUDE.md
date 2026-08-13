@@ -1,47 +1,18 @@
-<!-- gitnexus:start -->
-# GitNexus — Code Intelligence
+<!-- codebase-memory-mcp:start -->
+## Codebase Memory MCP — mandatory code graph
 
-This project is indexed by GitNexus as **bobcat88.github.io** (511 symbols, 622 relationships, 11 execution flows). Use the GitNexus MCP tools to understand code, assess impact, and navigate safely.
+`codebase-memory-mcp` replaces GitNexus for code graph, repository intelligence, architecture, call-path, and impact-analysis work.
 
-> Index stale? Run `node .gitnexus/run.cjs analyze` from the project root — it auto-selects an available runner. No `.gitnexus/run.cjs` yet? `npx gitnexus analyze` (npm 11 crash → `npm i -g gitnexus`; #1939).
+Before relying on it, every Claude Code, Codex/GPT, Gemini/Antigravity, or other agent must explicitly verify its own MCP connection to `codebase-memory-mcp`. Never assume installer auto-detection, another agent's configuration, or a previous machine/session is sufficient. If the MCP is missing, configure the current agent at user scope with the installed binary, restart/reload the agent if required, and verify the connection before using graph claims.
 
-## Always Do
+- Prefer the codebase-memory graph tools over broad grep/file-by-file discovery for structural questions.
+- Check project index status and coverage before treating graph results as exhaustive.
+- Run graph impact analysis before editing a function, class, or method; warn before HIGH or CRITICAL changes.
+- Run `detect_changes` before commit/push and review affected symbols and flows.
+- If this session does not expose the MCP tools, say so explicitly and use targeted source inspection as fallback; never silently use GitNexus.
+- Visualizer: `http://localhost:9749` (`Codebase Memory Visualizer.url` on the Desktop).
 
-- **MUST run impact analysis before editing any symbol.** Before modifying a function, class, or method, run `impact({target: "symbolName", direction: "upstream"})` and report the blast radius (direct callers, affected processes, risk level) to the user.
-- **MUST run `detect_changes()` before committing** to verify your changes only affect expected symbols and execution flows. For regression review, compare against the default branch: `detect_changes({scope: "compare", base_ref: "main"})`.
-- **MUST warn the user** if impact analysis returns HIGH or CRITICAL risk before proceeding with edits.
-- When exploring unfamiliar code, use `query({search_query: "concept"})` to find execution flows instead of grepping. It returns process-grouped results ranked by relevance.
-- When you need full context on a specific symbol — callers, callees, which execution flows it participates in — use `context({name: "symbolName"})`.
-- For security review, `explain({target: "fileOrSymbol"})` lists taint findings (source→sink flows; needs `analyze --pdg`).
-
-## Never Do
-
-- NEVER edit a function, class, or method without first running `impact` on it.
-- NEVER ignore HIGH or CRITICAL risk warnings from impact analysis.
-- NEVER rename symbols with find-and-replace — use `rename` which understands the call graph.
-- NEVER commit changes without running `detect_changes()` to check affected scope.
-
-## Resources
-
-| Resource | Use for |
-|----------|---------|
-| `gitnexus://repo/bobcat88.github.io/context` | Codebase overview, check index freshness |
-| `gitnexus://repo/bobcat88.github.io/clusters` | All functional areas |
-| `gitnexus://repo/bobcat88.github.io/processes` | All execution flows |
-| `gitnexus://repo/bobcat88.github.io/process/{name}` | Step-by-step execution trace |
-
-## CLI
-
-| Task | Read this skill file |
-|------|---------------------|
-| Understand architecture / "How does X work?" | `.claude/skills/gitnexus/gitnexus-exploring/SKILL.md` |
-| Blast radius / "What breaks if I change X?" | `.claude/skills/gitnexus/gitnexus-impact-analysis/SKILL.md` |
-| Trace bugs / "Why is X failing?" | `.claude/skills/gitnexus/gitnexus-debugging/SKILL.md` |
-| Rename / extract / split / refactor | `.claude/skills/gitnexus/gitnexus-refactoring/SKILL.md` |
-| Tools, resources, schema reference | `.claude/skills/gitnexus/gitnexus-guide/SKILL.md` |
-| Index, status, clean, wiki CLI commands | `.claude/skills/gitnexus/gitnexus-cli/SKILL.md` |
-
-<!-- gitnexus:end -->
+<!-- codebase-memory-mcp:end -->
 
 # CLAUDE.md — johanproust.me (Project Phoenix site)
 
@@ -68,12 +39,12 @@ Vault root: `/home/_johan/Documents/Borg/`. Shared fallback: `/home/_johan/Docum
 
 ## MCP Rules
 
-- Core MCPs: Memory, Context7, GitNexus (this repo is indexed — see block above).
+- Core MCPs: Memory, Context7, codebase-memory-mcp (this repo is indexed — see block above).
 - Enable Playwright for UI/visual verification of the site.
 - Use fully qualified MCP tool names in durable docs/skills. Keep secrets out of MCP config.
-- GitNexus discipline (above) is mandatory: `impact` before symbol edits, `detect_changes` before commits, honor HIGH/CRITICAL warnings.
+- codebase-memory-mcp discipline (above) is mandatory: `impact` before symbol edits, `detect_changes` before commits, honor HIGH/CRITICAL warnings.
 
-Use Beads, GitNexus, RTK, Caveman Full, GSD Core where supported. Durable facts → Borg vault, not chat.
+Use Beads, codebase-memory-mcp, RTK, Caveman Full, GSD Core where supported. Durable facts → Borg vault, not chat.
 
 ## AI Coding Rules
 
