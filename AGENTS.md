@@ -1,99 +1,63 @@
-<!-- codebase-memory-mcp:start -->
-## Codebase Memory MCP — mandatory code graph
+# AGENTS.md
 
-`codebase-memory-mcp` replaces GitNexus for code graph, repository intelligence, architecture, call-path, and impact-analysis work.
+<!-- ai-contract:begin profiles=base,node schema=1 -->
+This repo follows the agent-rules contract. Do not read the whole contract. Load only the section you need
+from D:/agent-rules/contract/stack-contract.md: "Data Egress Firewall", "UI Design Contract", "Desktop shell policy",
+"Accessibility floor", "Benchmark composition". Follow its "Completion Upgrade Proposals" rules when finishing a task.
+Code work follows D:/agent-rules/workflow/code-workflow.md (tiers, the cycle, auto-merge). Issues, merge requests,
+commits, changelog, README and what never gets committed: D:/agent-rules/workflow/writing-standards.md.
 
-Before relying on it, every Claude Code, Codex/GPT, Gemini/Antigravity, or other agent must explicitly verify its own MCP connection to `codebase-memory-mcp`. Never assume installer auto-detection, another agent's configuration, or a previous machine/session is sufficient. If the MCP is missing, configure the current agent at user scope with the installed binary, restart/reload the agent if required, and verify the connection before using graph claims.
+## First action of every session
+Run `python "D:/agent-rules/tools/ai_contract.py" doctor --harness <claude|codex|dsh|grok> --project .`
+and read the result. Any FAIL line: say so, fix it or ask. Never continue as if it passed. A harness
+that cannot load a required item must name it at the start, not skip it silently.
 
-- Prefer the codebase-memory graph tools over broad grep/file-by-file discovery for structural questions.
-- Check project index status and coverage before treating graph results as exhaustive.
-- Run graph impact analysis before editing a function, class, or method; warn before HIGH or CRITICAL changes.
-- Run `detect_changes` before commit/push and review affected symbols and flows.
-- If this session does not expose the MCP tools, say so explicitly and use targeted source inspection as fallback; never silently use GitNexus.
-- Visualizer: `http://localhost:9749` (`Codebase Memory Visualizer.url` on the Desktop).
+## Rules that hold in every harness
+- A task is done only with the real output of the repo gates below, not a description of it.
+- Smallest correct change. Read the surrounding code first and reuse its patterns.
+- Report what was skipped or not verified.
+- Keep `CHANGELOG.md` (Keep a Changelog format, newest first). Every change a user would notice adds an entry under `[Unreleased]` in the same merge request as the change.
+- Issues, merge requests, commits and the changelog are written in English, in full sentences, from the templates in `.gitlab/`.
 
-<!-- codebase-memory-mcp:end -->
+## Project setup (first session)
+Add `## Gates` (the local gate command and CI), `## Tracker` (the GitLab project, its area labels and epics) and
+`## Workflow overrides` to this file, then create the folders listed in code-workflow.md section 0.
 
-# Applications privacy rule (MANDATORY)
+## Triggers (load only when asked)
+- `/QLoop`, "improve until it scores": D:/agent-rules/protocols/qloop-protocol.md (UI: D:/agent-rules/protocols/qloop-ui-protocol.md).
+- Mission closure, RETEX, sponsor report, handoff: D:/agent-rules/protocols/mission-closure-retex-protocol.md.
 
-Tailored job applications **NEVER** live in this public repo (served via GitHub Pages = world-readable). They go in the **PRIVATE** repo `career-applications` (`github.com/bobcat88/career-applications`), surfaced here via a **gitignored symlink** `application/`.
+## Gates
+Fast gates run from `.githooks/pre-commit` (`git config core.hooksPath .githooks`): `npm run precommit`.
+Define the full gate list in this file before the first feature.
+<!-- ai-contract:end -->
 
-- **Public** (this repo): factory, `library/`, master CV designs — generic, shareable.
-- **Private** (`career-applications`): per-company `offer.md`, tailored CVs, lettres, pitches, gap analyses, source captures — anything naming a target company or tied to a specific offer.
+## Project rules
 
-**Référents.** `factory/render.js` (`parseReferents`) reads a `## Référents` section from the **private `offer.md`** and injects a "Références" block into tailored `cv-premium`/`cv-ats` **only when `--offer` is passed** — generic/public runs carry none (privacy by construction). **Never** put referent names/contacts in the public `library/`. Identities live in vault `Borg/300 Entities/People/`; see `[[Velocity Lab]]`.
+This repo is the **public career hub & CV factory** of Johan Proust (`bobcat88.github.io`, Project Phoenix).
 
-`.gitignore` must keep a **bare** `application` line. `application/` (trailing slash) only matches a real dir and would fail to ignore the symlink → leaks private data.
+### Applications Privacy Rule (MANDATORY)
+- Tailored job applications **NEVER** live in this public repo (GitHub Pages is world-readable). They live in the **private** companion repo `career-applications`, accessed here only through the gitignored symlink `application`.
+- **Public** (this repo): `factory/`, `library/`, master templates, generic `cv/` exports, `index.html`. Zero company-specific overrides, zero offer files, zero referent PII.
+- **Referents:** `factory/render.js` reads `## Référents` only from private `offer.md` files inside `career-applications`. Never store referent names or contacts in `library/` or tracked docs.
+- `.gitignore` must keep a **bare** `application` line (`application/` fails to ignore a symlink and leaks private data).
+- On Windows, verify `Get-Item application | Select-Object LinkType,Attributes` shows `SymbolicLink` / `ReparsePoint` (never plain `Directory`; never use Git-Bash `ln -s`).
 
-### Symlink (recreate if missing / fresh clone)
+### Phoenix Positioning & Content Rules
+- Problems **before** tools · results **before** missions · value **before** responsibilities.
+- `library/experience.json`, `library/profile.json`, `library/skills.json`, `library/case-studies.json`, and `library/missions.json` are the SSOT; run `bun run build:all` after library edits.
 
-**Windows warning:** Git-Bash's `ln -s` can silently fall back to a full recursive copy instead of erroring — no warning, exit code 0. Verify with `Get-Item application | Select-Object LinkType,Attributes`; it must show `LinkType: SymbolicLink` and `Attributes` containing `ReparsePoint`, not plain `Directory`. This happened on 2026-08-09.
+## Gates
+- `bun test factory/tests/render.test.mjs`
+- `git check-ignore application` (must output `application`)
+- `.githooks/pre-commit` blocks committing any `application` path, whitespace errors, or failing `bun test` checks.
+- `python "D:/agent-rules/tools/ai_contract.py" doctor --harness claude --profile node --project .`
 
-macOS/Linux:
-```bash
-cd bobcat88.github.io
-ln -s ../career-applications application   # sibling repos under Projects/CV/
-git check-ignore application               # must print: application
-```
+## Tracker
+- Private GitLab issue tracker: `https://gitlab.com/johanproust/bobcat88.github.io`
+- Area labels: `area:ats`, `area:layout`, `area:factory`, `area:content`, `area:site`, `area:privacy`, `area:hygiene`.
 
-Windows (PowerShell, not Git-Bash):
-```powershell
-New-Item -ItemType SymbolicLink -Path "application" -Target "..\career-applications"
-```
-
-Relative target (`../career-applications`) so both repos move together. Full rule + the parallel rule in `CLAUDE.md` and `career-applications/AGENTS.md`.
-
-## Beads routing rule
-
-Use the Beads database of the repo targeted by the work:
-- Public portfolio / factory / generic CV work: track in `bobcat88.github.io/.beads`.
-- Private per-company applications / private source captures: track in `career-applications/.beads`.
-- Work spanning both public and private repos: track in `bobcat88.github.io/.beads`.
-
-<!-- BEGIN BEADS INTEGRATION v:1 profile:minimal hash:7510c1e2 -->
-## Beads Issue Tracker
-
-This project uses **bd (beads)** for issue tracking. Run `bd prime` to see full workflow context and commands.
-
-### Quick Reference
-
-```bash
-bd ready              # Find available work
-bd show <id>          # View issue details
-bd update <id> --claim  # Claim work
-bd close <id>         # Complete work
-```
-
-### Rules
-
-- Use `bd` for ALL task tracking — do NOT use TodoWrite, TaskCreate, or markdown TODO lists
-- Run `bd prime` for detailed command reference and session close protocol
-- Use `bd remember` for persistent knowledge — do NOT use MEMORY.md files
-
-**Architecture in one line:** issues live in a local Dolt DB; sync uses `refs/dolt/data` on your git remote; `.beads/issues.jsonl` is a passive export. See https://github.com/gastownhall/beads/blob/main/docs/SYNC_CONCEPTS.md for details and anti-patterns.
-
-## Session Completion
-
-**When ending a work session**, you MUST complete ALL steps below. Work is NOT complete until `git push` succeeds.
-
-**MANDATORY WORKFLOW:**
-
-1. **File issues for remaining work** - Create issues for anything that needs follow-up
-2. **Run quality gates** (if code changed) - Tests, linters, builds
-3. **Update issue status** - Close finished work, update in-progress items
-4. **PUSH TO REMOTE** - This is MANDATORY:
-   ```bash
-   git pull --rebase
-   git push
-   git status  # MUST show "up to date with origin"
-   ```
-5. **Clean up** - Clear stashes, prune remote branches
-6. **Verify** - All changes committed AND pushed
-7. **Hand off** - Provide context for next session
-
-**CRITICAL RULES:**
-- Work is NOT complete until `git push` succeeds
-- NEVER stop before pushing - that leaves work stranded locally
-- NEVER say "ready to push when you are" - YOU must push
-- If push fails, resolve and retry until it succeeds
-<!-- END BEADS INTEGRATION -->
+## Workflow overrides
+- `origin` is private GitLab (`git@gitlab.com:johanproust/bobcat88.github.io.git`) where all code, issues, MRs, and work branches live.
+- `github` is the public GitHub Pages deploy remote (`https://github.com/bobcat88/bobcat88.github.io`). Never push to `github` without passing all privacy checks and explicit human approval.
+- Project runtime is Bun (`bun test`) rather than npm.

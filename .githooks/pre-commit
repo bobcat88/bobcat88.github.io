@@ -1,0 +1,17 @@
+#!/bin/sh
+set -e
+
+ROOT=$(git rev-parse --show-toplevel)
+cd "$ROOT"
+
+# Reject accidental staging of the private career-applications symlink or contents
+if git diff --cached --name-only | grep -qE '^application(/|$)'; then
+  echo "ERROR: Refusing to commit private 'application' path in public repo." >&2
+  exit 1
+fi
+
+git diff --cached --check
+
+if [ -f "factory/tests/render.test.mjs" ] && command -v bun >/dev/null 2>&1; then
+  bun test factory/tests/render.test.mjs
+fi

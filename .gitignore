@@ -1,6 +1,37 @@
 application
 
-# Beads / Dolt files (added by bd init)
-.dolt/
-*.db
-.beads-credential-key
+# Secrets and machine settings: never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+.claude/settings.local.json
+machine.toml
+
+# Dependencies and build output
+node_modules/
+target/
+dist/
+.venv/
+__pycache__/
+*.pyc
+
+# Local scratch and tool output
+tmp/
+.scratch/
+*.log
+*.tmp
+*.bak
+*.bak-*
+*.contract-new
+.playwright-cli/
+.wrangler/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+desktop.ini
