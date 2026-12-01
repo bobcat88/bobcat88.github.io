@@ -14,14 +14,14 @@ Up: [[Career - MOC]]
 
 **[[Vacorda Instruments]]** · Janvier 2015 – Juin 2015 · Chengdu (Chine) · 6 mois
 
-**Profil** : [Johan PROUST](mailto:johanproust@gmail.com)
+**Profil** : [Johan PROUST](mailto:johanproust@pm.me)
 **Dossier de compétences complet** : [01- Dossier de compétences](https://bobcat88.github.io/cv/premium/cv-premium.html)
 
 ---
 
 ## SITUATION
 
-Entreprise industrielle (instrumentation scientifique) **sans présence digitale**. Mission de **création et structuration from-scratch** de la première vitrine digitale et de la fondation de la stratégie webmarketing internationale (SEO, SEA, KPI). Double mandat : interface commerciale francophone et soutien à l'expansion internationale.
+Entreprise industrielle (instrumentation scientifique) **sans présence digitale**. Mission de **création et structuration de zéro** de la première vitrine digitale et de la fondation de la stratégie webmarketing internationale (SEO, SEA, KPI). Double mandat : interface commerciale francophone et soutien à l'expansion internationale.
 
 ## OBJECTIFS (TASK)
 
@@ -81,4 +81,4 @@ Tableau de bord performance digitale :
 
 ---
 
-> **Note sur l'expérience.** Mission **from-zéro à plateforme génératrice de leads**, conjuguant compétences techniques marketing digital et dimension commerciale opérationnelle. Démontre la capacité à **bâtir une stratégie de visibilité globale à partir de rien** et à piloter des budgets d'acquisition significatifs en contexte multiculturel.
+> **Note sur l'expérience.** Mission **de zéro à plateforme génératrice de leads**, conjuguant compétences techniques marketing digital et dimension commerciale opérationnelle. Démontre la capacité à **bâtir une stratégie de visibilité globale à partir de rien** et à piloter des budgets d'acquisition significatifs en contexte multiculturel.

@@ -18,5 +18,5 @@ Structurer un canal export à partir de zéro, piloter des négociations multicu
 ## 3. Résultats
 - **Part Export** : Passée de **5% à 20%** du CA global en 5 ans.
 - **Volume** : CA Export 2019 de **~15 M$**.
-- **Expansion** : Ouverture de 7 marchés émergeants (Malaisie, Cambodge, Indonésie...).
+- **Expansion** : Présence opérée sur 4 marchés émergents (Chine, Malaisie, Cambodge, Indonésie).
 - **Process** : Automatisation des appels d'offres via SAP Ariba.

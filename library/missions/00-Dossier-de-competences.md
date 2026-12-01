@@ -179,7 +179,7 @@ Sectors maîtrisés : **Défense · Banque · Industrie · Digital**.
 
 **Action** · Conception et déploiement site multilingue (vacorda.com) ; stratégie SEO/SEA (budget **24 000 $/an** Google Ads) ; cycle de vente francophone end-to-end ; recrutement profils internationaux (hispanophones) ; tableau de bord performance (trafic, conversion, CAC, ranking).
 
-**Résultat** · Plateforme génératrice de leads qualifiés ; écosystème digital from-zéro opérationnel. Poste exercé **90% en anglais**.
+**Résultat** · Plateforme génératrice de leads qualifiés ; écosystème digital de zéro opérationnel. Poste exercé **90% en anglais**.
 
 **Stack** · WIX · Google Analytics · Google Ads · Lighthouse.
 
@@ -191,7 +191,7 @@ Sectors maîtrisés : **Défense · Banque · Industrie · Digital**.
 
 **Situation** · Refonte e-commerce et site institutionnel, mission rattachée Direction Générale (sponsor PDG).
 
-**Action** · Maîtrise d'œuvre cycle de vie (cadrage, sélection prestataires, déploiement) ; chemin critique MS Project ; SEO/SEA budget **30 K€/an** ; campagnes emailing RGPD ; reporting mensuel CODIR/PDG ; formation utilisateurs CMS.
+**Action** · Maîtrise d'œuvre cycle de vie (cadrage, sélection prestataires, déploiement) ; chemin critique MS Project ; SEO/SEA budget **30 K€/an** ; campagnes emailing conformes CNIL ; reporting mensuel CODIR/PDG ; formation utilisateurs CMS.
 
 **Résultat** · **Trafic +196% · Conversion +23%** sur 2 ans. Refonte complète livrée dans les jalons.
 
@@ -221,7 +221,7 @@ Sectors maîtrisés : **Défense · Banque · Industrie · Digital**.
 |---|---|
 | **PMO / Project Management** | MS Project, Primavera P6, QDV (expert), SAP, RiskX, Excel (VBA/Macros), PowerBI, OpenText EIM |
 | **Agilité / Product Management** | Jira, Miro, Trello, Figma, Notion, ClickUp, Scrum, Kanban, Design Thinking |
-| **Développement / Data** | Java (Spring Boot), Python, SQL (MySQL, MongoDB), HTML/CSS/JS, Apps Script, VBA |
+| **Développement / Data** | Java (Spring Boot), Python, SQL (MySQL) / NoSQL (MongoDB), HTML/CSS/JS, Apps Script, VBA |
 | **AI / Automatisation** | Agents IA, LLMs, MCP, prompt engineering, automatisation Workspace |
 | **Communication** | Teams, Slack, Discord, Suite Office 365, Google Workspace |
 | **Méthodes** | EVM, WBS/OBS, SDLC, Scrum, Kanban, Design Thinking, RETEX, Change Management |
@@ -249,7 +249,7 @@ Sectors maîtrisés : **Défense · Banque · Industrie · Digital**.
 ## ENGAGEMENTS & DIVERS
 
 - **Missions humanitaires** : Cambodge, Chine — dons et organisation logistique d'événements caritatifs.
-- **Investissement & Finance** : gestion portefeuille familial, PnL +35%.
+- **Investissement & Finance** : gestion de portefeuille familial et modélisation de scénarios.
 - **Voyages** : 25+ pays traversés, 7 ans d'expatriation.
 - **Veille AI** : architecture agents, automatisation, LLMs, MCP.
 

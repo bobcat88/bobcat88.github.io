@@ -3,23 +3,30 @@
 <title>Johan Proust — Lettre de motivation</title>
 <link rel="stylesheet" href="../designs/base.css">
 <style>
-/* A4 cover letter — matches CV B aubergine. Factory fills the {{OFFER_*}} slots. */
-:root{ --ink:#23202a; --muted:#5d5666; --accent:#6e2b74; --plum:#34123a; --rule:#e3d6e5; }
-.page{ padding:18mm 20mm; font-size:10.6pt; line-height:1.5; }
-.head{ display:flex; justify-content:space-between; align-items:flex-start; border-bottom:2px solid var(--accent); padding-bottom:8pt; }
-.head .nm{ font-size:18pt; font-weight:800; color:var(--plum); }
-.head .ttl{ font-size:9.6pt; color:var(--accent); font-weight:600; margin-top:2pt; }
-.head .ct{ text-align:right; font-size:8.8pt; color:var(--muted); line-height:1.5; } .head .ct a{ color:var(--accent); text-decoration:none; }
-.meta{ display:flex; justify-content:space-between; margin-top:14pt; font-size:9.6pt; }
-.recipient b{ color:var(--plum); }
-.subject{ margin-top:14pt; font-weight:700; color:var(--plum); }
-.body{ margin-top:10pt; } .body p{ margin-bottom:8pt; text-align:justify; }
-.body .accent{ color:var(--accent); font-weight:600; }
-.sign{ margin-top:14pt; } .sign .signature{ display:block; width:34mm; height:13mm; object-fit:contain; object-position:left bottom; margin-top:2pt; } .sign .name{ font-weight:700; color:var(--plum); margin-top:2pt; }
-.tip{ background:#f7eef7; border-left:3px solid var(--accent); padding:6pt 9pt; font-size:8.6pt; color:var(--muted); margin-top:16pt; }
-@media print{ .tip{ display:none; } }
+@page { size: A4; margin: 16mm 18mm; }
+@page letter { size: letter; margin: 14mm 17mm; }
+body.paper-letter { --paper-width: 215.9mm; }
+body.paper-letter .page { page: letter; }
+.page { padding: 16mm 18mm; font-size: 10.2pt; line-height: 1.48; min-height: auto; overflow: visible; }
+@media print { .page { padding: 0; overflow: visible; min-height: auto; } }
+
+.head { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid var(--accent); padding-bottom: 8pt; }
+.head .nm { font-size: 18pt; font-weight: 800; color: var(--accent-strong); }
+.head .ttl { font-size: 9.6pt; color: var(--accent); font-weight: 600; margin-top: 2pt; }
+.head .ct { text-align: right; font-size: 8.8pt; color: var(--muted); line-height: 1.45; }
+.head .ct a { color: var(--accent); text-decoration: none; }
+.meta { display: flex; justify-content: space-between; align-items: flex-start; margin-top: 14pt; font-size: 9.6pt; }
+#place { margin-left: auto; color: var(--slate); }
+.recipient b { color: var(--accent-strong); }
+.subject { margin-top: 14pt; font-weight: 700; color: var(--accent-strong); }
+.body { margin-top: 10pt; }
+.body p { margin-bottom: 8pt; text-align: left; }
+.body .accent { color: var(--accent); font-weight: 600; }
+.sign { margin-top: 14pt; }
+.sign .signature { display: block; width: 34mm; height: 13mm; object-fit: contain; object-position: left bottom; margin-top: 2pt; }
+.sign .name { font-weight: 700; color: var(--accent-strong); margin-top: 2pt; }
 </style></head><body>
-<div class="toolbar no-print"><a href="../designs/gallery2.html">← Gallery</a><button onclick="print()">Print / PDF</button></div>
+<div class="toolbar no-print"><button onclick="print()">Print / PDF</button></div>
 <main class="page">
   <div class="head">
     <div><div class="nm" id="nm"></div><div class="ttl" id="ttl"></div></div>
@@ -37,17 +44,30 @@
     <p id="salaryPara" hidden></p>
     <p>{{REGARDS}}</p>
   </div>
-  <div class="sign"><span>{{CLOSING}}</span><img class="signature" src="johan-signature.png" alt=""><div class="name" id="sign"></div></div>
-  <div class="tip no-print">⚙️ Factory : remplir les {{OFFER_*}} depuis <code>factory/offers/&lt;offre&gt;.md</code> + <code>library/achievements.md</code>. Garde ≤ 1 page, 4-5 paragraphes, résultats-first.</div>
+  <div class="sign"><span>{{CLOSING}}</span><img class="signature" src="johan-signature.png" alt="" onerror="this.style.display='none'"><div class="name" id="sign"></div></div>
 </main>
-<script src="../designs/data.js?b=3"></script>
+<script src="../designs/data.js"></script>
 <script>
-const d=window.CV_DATA, $=id=>document.getElementById(id);
-$("nm").textContent=d.name; $("ttl").textContent=d.title;
-$("ct").innerHTML=d.contact.map(([k,t,h])=>h?`<a href="${h}">${t}</a>`:t).join("<br>");
-$("sign").textContent=d.name;
-if(d.salaryExpectation){
-  $("salaryPara").textContent=`${d.ui.letter.salaryLead} ${d.salaryExpectation}.`;
-  $("salaryPara").hidden=false;
+const d = window.CV_DATA || {};
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "")
+  .replace(/&/g, "&amp;")
+  .replace(/</g, "&lt;")
+  .replace(/>/g, "&gt;")
+  .replace(/"/g, "&quot;");
+
+if (d.lang) document.documentElement.lang = d.lang;
+if (d.paper === "letter") document.body.classList.add("paper-letter");
+
+$("nm").textContent = d.name || "";
+$("ttl").textContent = d.title || "";
+$("ct").innerHTML = (d.contact || [])
+  .map(([, t, h]) => h ? `<a href="${esc(h)}">${esc(t)}</a>` : esc(t))
+  .join("<br>");
+$("sign").textContent = d.name || "";
+if (d.salaryExpectation) {
+  const lead = d.ui?.letter?.salaryLead || "";
+  $("salaryPara").textContent = `${lead} ${d.salaryExpectation}.`.trim();
+  $("salaryPara").hidden = false;
 }
 </script></body></html>

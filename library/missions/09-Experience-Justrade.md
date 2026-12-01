@@ -14,7 +14,7 @@ Up: [[Career - MOC]]
 
 **[[Justrade International]]** · Septembre 2011 – Août 2012 · Yiwu (Chine) · 1 an
 
-**Profil** : [Johan PROUST](mailto:johanproust@gmail.com)
+**Profil** : [Johan PROUST](mailto:johanproust@pm.me)
 **Dossier de compétences complet** : [01- Dossier de compétences](https://bobcat88.github.io/cv/premium/cv-premium.html)
 
 ---

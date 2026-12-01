@@ -51,7 +51,7 @@ Tag each skill with missions where it's proven. The render script filters by off
 | Apps Script (apps PMO sur mesure) | App PMO Kanban/KPI/jalons ; gain **440–2760 h/an** | Arkéa |
 | VBA / Excel (industrialisation) | Risques **3h → 15 min** ; chiffrage industrialisé | Thales ISR |
 | Java / Spring Boot | MVP CRM sécurisé livré | EPSI |
-| SQL (MySQL, MongoDB) | BDD produits/stocks/commandes | EPSI |
+| SQL (MySQL) / NoSQL (MongoDB) | BDD produits/stocks/commandes | EPSI |
 | HTML/CSS/JS | App PMO front, sites web | Arkéa, Diadom, Vacorda |
 | Python | Outils, automatisation, trading | Veille / perso |
 | Modélisation workflows & optimisation process | Automatisation chaîne de valeur | Arkéa, Thales |
@@ -103,6 +103,6 @@ Tag each skill with missions where it's proven. The render script filters by off
 |---|---|
 | PMO / PM | MS Project, Primavera P6, QDV (expert), SAP, RiskX, Excel VBA/Macros, PowerBI, OpenText EIM |
 | Agile / Product | Jira, Miro, Trello, Figma, Notion, ClickUp, Scrum, Kanban, Design Thinking |
-| Dev / Data | Java (Spring Boot), Python, SQL (MySQL, MongoDB), HTML/CSS/JS, Apps Script, VBA |
+| Dev / Data | Java (Spring Boot), Python, SQL (MySQL) / NoSQL (MongoDB), HTML/CSS/JS, Apps Script, VBA |
 | AI / Auto | Agents IA, LLMs, MCP, prompt engineering, Workspace automation |
 | Méthodes | EVM, WBS/OBS, SDLC, Scrum, Kanban, Design Thinking, RETEX, Change Management |

@@ -2,15 +2,23 @@
   "_comment": "SINGLE SOURCE OF TRUTH for identity. Edit here, every CV re-renders. Project Phoenix.",
   "identity": {
     "fullName": "Johan PROUST",
+    "fullNameEn": "Johan Proust",
     "location": "Brest, France",
     "mobility": "Remote / national / international",
     "citizenship": "UE (France)",
     "citizenshipEn": "EU (France)",
     "residenceCountry": "France",
-    "relocationStance": "Relocation possible pour package adapté",
-    "relocationStanceEn": "Open to relocation for the right package",
+    "relocationStance": "Mobilité nationale et internationale",
+    "relocationStanceEn": "Open to relocation",
     "titleAts": [
       "Chef de projet senior",
+      "PMO",
+      "Program Manager",
+      "Product Owner",
+      "Business Analyst"
+    ],
+    "titleAtsEn": [
+      "Senior Project Manager",
       "PMO",
       "Program Manager",
       "Product Owner",
@@ -42,9 +50,9 @@
       "programmes"
     ],
     "tagline": "Je transforme des environnements complexes en systèmes de décision pilotables, compréhensibles et évolutifs.",
-    "taglineEn": "I turn complex environments into decision systems that are steerable, understandable, and built to evolve.",
-    "narrativeThread": "J'apporte gouvernance, méthode et fiabilité de décision dans des environnements radicalement différents et désordonnés — défense/aéro, banque de détail, industrie cross-culturelle, fintech, open source. Cette amplitude prouve que je structure des systèmes, pas des industries.",
-    "narrativeThreadEn": "I bring governance, method and decision reliability into radically different, unstructured environments: Defense/aerospace, retail banking, cross-cultural industry, fintech, open source. That range proves I structure systems, not industries.",
+    "taglineEn": "I turn complex environments into measurable, governed decision systems built to evolve.",
+    "narrativeThread": "J'apporte gouvernance, méthode et fiabilité de décision dans des environnements radicalement différents et désordonnés : défense/aéro, banque de détail, industrie cross-culturelle. Cette amplitude prouve que je structure des systèmes, pas des industries.",
+    "narrativeThreadEn": "I bring governance, method and decision reliability into radically different, unstructured environments: Defense/aerospace, retail banking, cross-cultural industry. That range proves I structure systems, not industries.",
     "principles": [
       "problèmes avant outils",
       "résultats avant missions",
@@ -70,22 +78,25 @@
   },
   "headlineMetrics": [
     {
-      "label": "Portefeuilles pilotés",
-      "labelEn": "Project portfolios managed",
+      "experienceId": "thales",
+      "label": "Portefeuille Défense appuyé",
+      "labelEn": "Defense bid portfolio supported",
       "value": "> 1 Md€",
       "valueEn": "> EUR 1B",
-      "context": "Défense — Thales ISR",
+      "context": "Défense · Thales ISR",
       "contextEn": "Defense, Thales ISR"
     },
     {
-      "label": "CA Export piloté",
-      "labelEn": "Export revenue managed",
-      "value": "5% → 20% (~15M$)",
+      "experienceId": "shuhan",
+      "label": "CA Export développé",
+      "labelEn": "Export revenue share grown",
+      "value": "5% -> 20% (~15 M$)",
       "valueEn": "5% -> 20% (~USD 15M)",
       "context": "Sichuan Shuhan Plastics",
       "contextEn": "Sichuan Shuhan Plastics"
     },
     {
+      "experienceId": "diadom",
       "label": "Refonte e-commerce",
       "labelEn": "E-commerce revamp",
       "value": "+196% trafic / +23% conversion",
@@ -94,20 +105,22 @@
       "contextEn": "Diadom"
     },
     {
-      "label": "Industrialisation risques",
-      "labelEn": "Risk processing industrialized",
-      "value": "3h → 15 min / offre (-92%)",
+      "experienceId": "thales",
+      "label": "Automatisation risques ROR",
+      "labelEn": "Risk review automation",
+      "value": "3h -> 15 min / offre (-92%)",
       "valueEn": "3h -> 15 min / bid (-92%)",
       "context": "Thales ISR",
       "contextEn": "Thales ISR"
     },
     {
-      "label": "Gain capacitaire PMO",
-      "labelEn": "PMO capacity gain",
-      "value": "440–2760 h/an (~31–135 k€/an)",
-      "valueEn": "440-2,760 h/year (~EUR 31-135k/year)",
+      "experienceId": "arkea",
+      "label": "Gouvernance & app PMO déployée",
+      "labelEn": "PMO governance & deployed app",
+      "value": "~174 projets · 440+ h/an",
+      "valueEn": "~174 projects · 440+ h/year",
       "context": "Crédit Mutuel Arkéa",
-      "contextEn": "Credit Mutuel Arkea"
+      "contextEn": "Crédit Mutuel Arkéa"
     }
   ],
   "languages": [
@@ -128,70 +141,61 @@
   ],
   "education": [
     {
-      "year": "2014",
-      "title": "Master 2 — Gestion de Projet IT & Business Intelligence",
-      "titleEn": "Master's Degree, IT & Business Intelligence Project Management",
-      "school": "ESC Montpellier (Bac+5)",
-      "schoolEn": "ESC Montpellier (Bac+5)"
-    },
-    {
       "year": "2024",
-      "title": "Développeur Cybersécurité",
-      "titleEn": "Cybersecurity Developer",
+      "title": "Développeur Cybersécurité (RNCP)",
+      "titleEn": "Cybersecurity Developer (Diploma)",
       "school": "EPSI Rennes",
       "schoolEn": "EPSI Rennes"
     },
     {
+      "year": "2014",
+      "title": "Master 2 — Gestion de Projet IT & Business Intelligence",
+      "titleEn": "MSc in IT & Business Intelligence Project Management",
+      "school": "Montpellier Business School (ESC)",
+      "schoolEn": "Montpellier Business School (ESC)"
+    }
+  ],
+  "certifications": [
+    {
       "year": "2024",
       "title": "Certified Agile Master (Scrum / Kanban)",
       "titleEn": "Certified Agile Master (Scrum / Kanban)",
-      "school": "",
-      "schoolEn": ""
-    },
-    {
-      "year": "2024",
-      "title": "Career Essentials in Project Management",
-      "titleEn": "Career Essentials in Project Management",
-      "school": "LinkedIn Learning · Microsoft",
-      "schoolEn": "LinkedIn Learning · Microsoft"
+      "issuer": "Certification professionnelle, Scrum & Kanban",
+      "issuerEn": "Professional Certification, Scrum & Kanban"
     },
     {
       "year": "2023",
       "title": "Microsoft Project Management",
       "titleEn": "Microsoft Project Management",
-      "school": "Microsoft",
-      "schoolEn": "Microsoft"
+      "issuer": "Microsoft",
+      "issuerEn": "Microsoft"
     }
   ],
   "compensation": {
-    "freelanceTjm": "465 €/jour",
-    "cdiPackageEstimate": "55–62 k€ brut/an",
-    "cdiBasis": "TJM 465 €/j × ~218 j facturables, net des charges patronales et de la prime de flexibilité freelance — fourchette indicative pour un poste PMO/PM senior (Brest/remote)",
     "stance": "Ouvert à la discussion — l'adéquation de la mission prime sur le package.",
     "stanceEn": "Open to discussion — mission fit matters most."
   },
-  "availability": "Freelance (Velocity Lab — EI) ou CDI",
-  "availabilityEn": "Freelance (Velocity Lab, sole proprietorship) or permanent contract",
+  "availability": "Ouvert aux opportunités stratégiques",
+  "availabilityEn": "Open to strategic opportunities",
   "availabilityOfferFr": "en Freelance, CDI ou CDD selon les possibilités",
   "availabilityOfferEn": "on a Freelance, permanent, or fixed-term basis depending on the opportunity",
   "engagements": [
     "Missions humanitaires (Cambodge, Chine)",
-    "Gestion portefeuille familial (PnL +35%)",
     "Veille AI : agents autonomes, LLMs, MCP, prompt engineering",
     "25+ pays, 7 ans d'expatriation"
   ],
   "pitch": {
     "p30": {
-      "fr": "Senior PMO & Product Owner, 13 ans dont 7 en Asie. J'entre dans des environnements complexes (défense, banque, industrie cross-culturelle, fintech) et j'en fais des systèmes pilotables : gouvernance, processus, données, équipes, IA. Profil hybride tech × business : je structure en COMEX comme je code l'outil qui exécute.",
-      "en": "Senior PMO & Product Owner, 13 years including 7 in Asia. I go into complex environments (Defense, banking, cross-cultural industry, fintech) and turn them into steerable systems: governance, process, data, teams, AI. Hybrid tech x business profile: as comfortable structuring board-level trade-offs as coding the tool that runs them."
+      "fr": "Senior PMO & Product Owner, 13 ans dont 7 en Asie. J'entre dans des environnements complexes (défense, banque, industrie cross-culturelle) et j'en fais des systèmes pilotables : gouvernance, processus, données, équipes, IA. Profil hybride tech × business : je structure en COMEX comme je code l'outil qui exécute.",
+      "en": "Senior PMO & Product Owner with 13 years of experience (7 in Asia) across Defense, banking, and cross-cultural industry. I turn operational complexity into measurable, governed systems across governance, process, data, teams, and AI. Hybrid tech x business profile: as comfortable structuring Executive Committee trade-offs as coding the tool that runs them."
     },
     "solve": {
       "fr": ["Programmes exposés & arbitrages à structurer", "Gouvernance & pilotage de portefeuilles à risque", "Processus & données à rendre pilotables", "Delivery produit + conduite du changement", "Automatisation / IA contrôlée dans le pilotage"],
-      "en": ["Exposed programs & trade-offs to structure", "Governance & steering of at-risk portfolios", "Processes & data to make steerable", "Product delivery + change management", "Controlled automation / AI in steering"]
+      "en": ["Exposed programs & trade-offs to structure", "Governance & steering of at-risk portfolios", "Processes & data to make governed and measurable", "Product delivery + change management", "Controlled automation / AI in steering"]
     },
     "seek": {
-      "fr": ["Sujets où complexité humaine + technique se rejoignent", "Mission > intitulé de poste", "Freelance (TJM 465 €/j) ou CDI (~55-62 k€, ouvert)", "Impact mesurable, autonomie, exposition stratégique"],
-      "en": ["Topics where human and technical complexity meet", "Mission fit over job title", "Freelance (EUR 465/day) or permanent (~EUR 55-62k, open)", "Measurable impact, autonomy, strategic exposure"]
+      "fr": ["Sujets où complexité humaine + technique se rejoignent", "Mission > intitulé de poste", "Impact mesurable, autonomie, exposition stratégique"],
+      "en": ["Topics where human and technical complexity meet", "Mission fit over job title", "Measurable impact, autonomy, strategic exposure"]
     }
   },
   "passionProjects": [
@@ -214,8 +218,8 @@
       "id": "ai-knowledge-graph",
       "name": "AI Knowledge Graph",
       "labelFr": "Knowledge Graph pour gouvernance IA",
-      "descriptionEn": "Continuous experimentation with knowledge management, LLM orchestration, MCP, governance, retrieval and automation to improve context quality and decision-making.",
-      "descriptionFr": "Expérimentation continue autour de la gestion de connaissances, de l'orchestration LLM, du MCP, du retrieval et de l'automatisation pour améliorer la qualité du contexte, la traçabilité et la prise de décision.",
+      "descriptionEn": "Architecture for LLM context governance, MCP orchestration, and retrieval traceability to improve decision reliability.",
+      "descriptionFr": "Architecture de gouvernance du contexte LLM, orchestration MCP et traçabilité du retrieval pour fiabiliser la prise de décision.",
       "valueSignal": "Shows hands-on understanding of context quality, retrieval, AI governance, orchestration and human validation.",
       "selection": {
         "proofWeight": 9,
@@ -227,8 +231,8 @@
     },
     {
       "id": "borginvestor-trading-algo",
-      "name": "BorgInvestor / Trading Algo Stack",
-      "labelFr": "Stack trading algorithmique",
+      "name": "Algorithmic Trading & Telemetry Stack",
+      "labelFr": "Stack de trading algorithmique & télémétrie",
       "descriptionEn": "Personal trading, screener and investor-automation stack with backtesting, live sentinel, telemetry, benchmark baselines, broker integrations and a learning loop for strategy review.",
       "descriptionFr": "Stack personnel de trading algorithmique, screening et automatisation investisseur : backtests, live sentinel, télémétrie, baselines de performance, intégrations broker et boucle d'apprentissage pour revue de stratégie.",
       "valueSignal": "Applies systems thinking to finance through hypothesis testing, telemetry, scenario comparison, automation and evidence-based decisions.",
@@ -242,8 +246,8 @@
     },
     {
       "id": "ai-bonanza",
-      "name": "AI-Bonanza",
-      "labelFr": "Benchmark d'outils IA",
+      "name": "AI Tooling Benchmark Suite (AI-Bonanza)",
+      "labelFr": "Banc d'essai d'outillage IA (AI-Bonanza)",
       "descriptionEn": "Benchmark suite for AI tooling, measuring wall time, memory, output quality and cold start across real fixtures, with promotion rules and a living winner matrix.",
       "descriptionFr": "Banc d'essai personnel pour outillage IA : mesure du temps d'exécution, mémoire, qualité de sortie et cold start sur données réelles, avec règles de promotion et matrice de référence.",
       "valueSignal": "Evidence-first approach to AI tooling: tools are selected on measured performance and output quality, not hype.",
@@ -272,8 +276,8 @@
     },
     {
       "id": "rusty-miro-squid",
-      "name": "RustyMiroSquid",
-      "labelFr": "Simulation multi-agents investissement",
+      "name": "Multi-Agent Financial Simulation Engine",
+      "labelFr": "Moteur de simulation financière multi-agents",
       "descriptionEn": "Fork and redesign of a multi-agent simulation engine for predictive investment analysis, adding Rust-native data processing, market integration, semantic cache, prompt compression and sentiment-velocity concepts.",
       "descriptionFr": "Fork et refonte d'un moteur de simulation multi-agents orienté analyse prédictive d'investissement : data processing Rust-native, intégration marché, cache sémantique, compression de prompts et suivi de vitesse de sentiment.",
       "valueSignal": "Shows ability to analyze an AI system architecture, identify bottlenecks and redesign it for a financial decision-support use case.",

@@ -14,7 +14,7 @@ Up: [[Career - MOC]]
 
 **[[Sichuan Shuhan Plastics]] Co., LTD.** · Juin 2015 – Janvier 2020 · Deyang (Chine) · 4 ans 7 mois
 
-**Profil** : [Johan PROUST](mailto:johanproust@gmail.com)
+**Profil** : [Johan PROUST](mailto:johanproust@pm.me)
 **Dossier de compétences complet** : [01- Dossier de compétences](https://bobcat88.github.io/cv/premium/cv-premium.html)
 
 ---

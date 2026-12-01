@@ -1,38 +1,78 @@
 [
   {
+    "id": "arkea-bp-ia",
+    "startDate": "2026-09",
+    "endDate": null,
+    "kind": "employment",
+    "role": { "fr": "Business Partner IA", "en": "AI Business Partner" },
+    "company": { "fr": "Crédit Mutuel Arkéa | Innovation et Data Office", "en": "Crédit Mutuel Arkéa | Innovation & Data Office" },
+    "period": { "fr": "Sept. 2026 – Présent", "en": "Sep 2026 – Present" },
+    "location": { "fr": "Brest", "en": "Brest" },
+    "context": { "fr": "Business Partner IA du service Data et IA Responsable, entre les entités métier et l'IA Factory.", "en": "AI Business Partner in the Data & AI service, between business entities and the AI Factory." },
+    "selection": {
+      "proofWeight": 7,
+      "proofType": "solid",
+      "durationMonths": 3,
+      "recency": 10,
+      "themes": ["ai adoption", "artificial intelligence", "data", "banque", "banking", "gouvernance", "governance", "stakeholders", "parties prenantes", "roadmap", "feuille de route", "transformation", "automation", "enablement", "customer", "client", "cas d'usage", "use cases", "workflows", "tooling"],
+      "keywords": ["Business Partner IA", "AI business partner", "Business Partner", "artificial intelligence", "intelligence artificielle", "AI Factory", "IA Factory", "cas d'usage", "use cases", "adoption", "enablement", "stakeholders", "feuille de route", "roadmap", "pré-cadrage", "agent skills", "skills d'agents", "agents IA", "AI agents", "prompt", "context", "workflows", "Data Office", "gouvernance", "engagements", "relais IA", "Crédit Mutuel Arkéa", "customer", "post-sale", "best practices"]
+    },
+    "stack": { "fr": ["Business Partnering IA", "Qualification de cas d'usage", "Skills d'agents IA", "Cartographie de processus", "Gouvernance"], "en": ["AI Business Partnering", "Use-case qualification", "AI agent skills", "Process mapping", "Governance"] },
+    "bullets": {
+      "fr": [
+        "Assurer le rôle d'interlocuteur unique entre les entités métier et l'IA Factory : qualification des cas d'usage, cadrage des besoins et suivi des engagements de livraison.",
+        "Piloter les revues hebdomadaires de portefeuille avec les directions de service et de département : levée des blocages, affectation des porteurs et jalons, suivi du respect des délais.",
+        "Cartographier le processus Business Partner IA de bout en bout (baseline validée oct. 2026) et concevoir un processus cible assisté par agents.",
+        "Concevoir et valider 14 skills d'agents IA réutilisables ainsi que 14 supports d'acculturation métier sur 121 scénarios de test en vue du déploiement pilote."
+      ],
+      "en": [
+        "Serve as the single business-to-AI-Factory partner across Data & AI initiatives, qualifying use cases, framing requirements, and tracking delivery commitments for requesting business units.",
+        "Drive weekly portfolio governance reviews with service and department leadership, resolving blockers, assigning decision owners and target dates, and tracking schedule adherence.",
+        "Mapped the end-to-end AI business-partner workflow (baseline validated Oct 2026) and designed an agent-assisted target operating process.",
+        "Engineered and validated 14 reusable AI agent skills and 14 stakeholder enablement decks across 121 test scenarios ahead of pilot rollout."
+      ]
+    }
+  },
+  {
     "id": "arkea",
-    "role": { "fr": "PMO Stratégique / Business Analyst", "en": "Strategic PMO / Business Analyst" },
+    "startDate": "2026-03",
+    "endDate": "2026-09",
+    "kind": "freelance",
+    "role": { "fr": "PMO Stratégique / Business Analyst (Freelance)", "en": "Strategic PMO / Business Analyst (Freelance)" },
     "company": { "fr": "Crédit Mutuel Arkéa | Banque de Détail", "en": "Crédit Mutuel Arkéa | Retail Banking" },
-    "period": { "fr": "Mars 2026 – Présent", "en": "March 2026 – Present" },
+    "period": { "fr": "Mars 2026 – Sept. 2026", "en": "Mar 2026 – Sep 2026" },
     "location": { "fr": "Brest", "en": "Brest" },
     "context": { "fr": "Direction d'un cadre commun de pilotage des initiatives du Plan stratégique en banque de détail.", "en": "Leading a shared steering framework for Retail Banking's strategic-plan initiatives." },
     "selection": {
       "proofWeight": 10,
       "proofType": "flagship",
-      "durationMonths": 12,
-      "recency": 10,
-      "themes": ["banque", "strategie", "pmo", "business analysis", "data", "ia", "gouvernance", "transformation", "automation", "outillage", "processus", "rituels", "adoption", "banking", "strategy", "governance", "dashboards", "monitoring"],
+      "durationMonths": 7,
+      "recency": 9,
+      "themes": ["banque", "strategie", "pmo", "business analysis", "data", "ai adoption", "gouvernance", "transformation", "automation", "outillage", "processus", "rituels", "adoption", "banking", "strategy", "governance", "dashboards", "monitoring"],
       "keywords": ["Crédit Mutuel Arkéa", "PMO stratégique", "Business Analyst", "Plan stratégique", "KPI", "jalons", "Apps Script", "POC IA", "gouvernance", "comités", "data", "outils", "processus", "rituels", "référentiels", "traçabilité", "adoption", "pilotage transverse", "dashboards", "data analysis", "monitoring"]
     },
     "stack": { "fr": ["PMO", "Business Analysis", "Apps Script", "Kanban / KPI", "POC IA", "Gouvernance"], "en": ["PMO", "Business Analysis", "Apps Script", "Kanban / KPI", "AI PoC", "Governance"] },
     "bullets": {
       "fr": [
-        "Cadre commun de qualification des initiatives du Plan stratégique (12-18 mois), alignant marketing, data, expérience client et process.",
+        "Cadre commun de qualification sur ~174 projets actifs répartis sur 3 niveaux de gouvernance du Plan stratégique (12-18 mois), alignant marketing, data, expérience client et process.",
         "Application PMO sur mesure (Apps Script : Kanban, KPI, jalons, alertes) + POC génération auto de comptes rendus.",
-        "Gain capacitaire estimé 440–2760 h/an (~31–135 k€/an), traçabilité des décisions, effet plateforme."
+        "Gain capacitaire estimé à 440+ h/an sur le socle PMO déployé (~174 initiatives actives), complété par un POC d'automatisation des comptes rendus de comité."
       ],
       "en": [
-        "Built a shared qualification framework for the strategic plan (12-18 months), aligning marketing, data, customer experience and process teams.",
+        "Built a shared qualification framework across ~174 active projects and 3 governance tiers for the strategic plan (12-18 months), aligning marketing, data, customer experience and process teams.",
         "Built a custom PMO application (Apps Script: Kanban, KPIs, milestones, alerts) plus a committee-minutes automation PoC.",
-        "Delivered an estimated capacity gain of 440-2,760 h/year (~EUR 31-135k/year) through decision traceability and process standardization."
+        "Delivered an estimated 440+ h/year capacity gain from the deployed Apps Script PMO platform across ~174 active initiatives, plus a committee-minutes automation PoC."
       ]
     }
   },
   {
     "id": "neosoft",
+    "startDate": "2025-10",
+    "endDate": "2025-12",
+    "kind": "employment",
     "role": { "fr": "Product Owner | MVP application interne", "en": "Product Owner | Internal MVP Application" },
     "company": { "fr": "NeoSoft", "en": "NeoSoft" },
-    "period": { "fr": "Oct. 2025 – Déc. 2025", "en": "Oct. 2025 – Dec. 2025" },
+    "period": { "fr": "Oct. 2025 – Déc. 2025", "en": "Oct 2025 – Dec 2025" },
     "location": { "fr": "Brest / Rennes", "en": "Brest / Rennes" },
     "context": { "fr": "Cadrage amont et prototypage d'un MVP d'application interne métier.", "en": "Upstream framing and prototyping of an internal business-application MVP." },
     "selection": {
@@ -40,26 +80,29 @@
       "proofType": "solid",
       "durationMonths": 3,
       "recency": 9,
-      "themes": ["product ownership", "cadrage", "mvp", "design thinking", "ux", "backlog", "facilitation"],
-      "keywords": ["Product Owner", "MVP", "POC", "Figma", "Design Thinking", "backlog", "roadmap", "pré-cadrage", "besoin métier"]
+      "themes": ["product ownership", "cadrage", "mvp", "design thinking", "ux/ui design", "backlog", "facilitation"],
+      "keywords": ["Product Owner", "MVP", "POC", "Figma", "Design Thinking", "backlog", "roadmap", "pré-cadrage", "besoin métier", "product discovery", "prototyping", "UX/UI", "stakeholder alignment"]
     },
     "stack": { "fr": ["Product Owner", "Design Thinking", "Figma", "UX / UI", "Backlog Kanban"], "en": ["Product Owner", "Design Thinking", "Figma", "UX / UI", "Kanban Backlog"] },
     "bullets": {
       "fr": [
-        "Design Thinking, prototypage Figma, parcours UX/UI, backlog Kanban itératif, facilitation Dev-Design.",
+        "Animer des ateliers Design Thinking, concevoir le prototypage Figma et les parcours UX/UI, structurer le backlog Kanban et faciliter l'alignement Dev-Design.",
         "POC validé + prototype livré + roadmap MVP exploitable sans retro-cadrage."
       ],
       "en": [
-        "Design thinking, Figma prototyping, UX/UI journeys, iterative Kanban backlog, Dev-Design facilitation.",
+        "Facilitated Design Thinking workshops, built Figma prototypes and UX/UI user journeys, structured an iterative Kanban backlog, and aligned engineering and design teams.",
         "Validated PoC, delivered prototype, and an actionable MVP roadmap with no rework."
       ]
     }
   },
   {
     "id": "thales",
+    "startDate": "2024-10",
+    "endDate": "2025-10",
+    "kind": "employment",
     "role": { "fr": "PMO & Support Bid Management", "en": "PMO & Bid Management Support" },
     "company": { "fr": "Thales ISR (via MIGSO-PCUBED)", "en": "Thales ISR (via MIGSO-PCUBED)" },
-    "period": { "fr": "Oct. 2024 – Oct. 2025", "en": "Oct. 2024 – Oct. 2025" },
+    "period": { "fr": "Oct. 2024 – Oct. 2025", "en": "Oct 2024 – Oct 2025" },
     "location": { "fr": "Brest", "en": "Brest" },
     "context": { "fr": "Support bid management sur un portefeuille d'offres Défense multi-milieux à forts enjeux financiers.", "en": "Bid management support on a high-stakes, multi-domain Defense bid portfolio." },
     "selection": {
@@ -70,81 +113,90 @@
       "themes": ["pmo", "gouvernance", "finance", "risque", "defense", "reporting", "codir", "automation", "configuration", "multi-sites", "conduite du changement", "data", "monitoring", "procurement"],
       "keywords": ["PMO", "Bid Management", "Thales", "Défense", "portefeuille", ">1Md€", "risques", "ROR", "Excel", "VBA", "RETEX", "CODIR", "reporting", "configuration d'offres", "QDV", "EIM", "GED", "Besoin de Savoir", "multi-sites", "conduite du changement", "data management", "monitoring", "procurement", "RFI", "RFP"]
     },
-    "stack": { "fr": ["PMO", "Bid Management", "Pilotage financier RC / NRC", "Excel / VBA", "Gestion des risques (ROR)", "RETEX CODIR"], "en": ["PMO", "Bid Management", "RC / NRC Financial Steering", "Excel / VBA", "Risk Management (ROR)", "CODIR Lessons-Learned"] },
+    "stack": { "fr": ["PMO", "Bid Management", "Pilotage financier RC / NRC", "Excel / VBA", "Gestion des risques (ROR)", "RETEX CODIR"], "en": ["PMO", "Bid Management", "RC / NRC Financial Steering", "Excel / VBA", "Risk Management", "Executive Lessons-Learned"] },
     "bullets": {
       "fr": [
-        "Portefeuille +50 offres Défense multi-milieux, budgets jusqu'à >1Md€ ; pilotage financier RC/NRC, optimisation marge.",
+        "Appui à 4 Bid Managers sur un portefeuille de +50 offres Défense multi-milieux (offres jusqu'à >1Md€) : pilotage financier RC/NRC et analyse de marge.",
         "Industrialisation Excel/VBA de la gestion des risques (ROR) : 3h → 15 min par offre (-92%).",
-        "RETEX stratégique mandaté par la GBU ISR, rapport CODIR ; « au-dessus des attentes sur 7 livrables / 10 »."
+        "Audit post-offre Win-Rate mandaté par la division Défense auprès du CODIR ; « au-dessus des attentes sur 7 livrables / 10 »."
       ],
       "en": [
-        "Managed a 50+ bid multi-domain Defense portfolio, budgets up to >EUR 1B; RC/NRC financial steering, margin optimization.",
-        "Industrialized Excel/VBA risk management (ROR): 3h to 15 min per bid (-92%).",
-        "Delivered a strategic lessons-learned audit mandated by the ISR GBU to CODIR DMS France; \"above expectations on 7 of 10 deliverables\"."
+        "Supported 4 Bid Managers across a 50+ bid multi-domain Defense portfolio (individual bids up to >EUR 1B), leading RC/NRC financial tracking and margin analysis.",
+        "Industrialized Excel/VBA risk review workflows: cut processing time from 3h to 15 min per bid (-92%).",
+        "Delivered a post-bid win-rate audit mandated by the Defense division to the Executive Board, rated above expectations on 7 of 10 deliverables."
       ]
     }
   },
   {
     "id": "epsi",
-    "role": { "fr": "Product Owner + Coach Agile | CRM sécurisé", "en": "Product Owner + Agile Coach | Secure CRM" },
-    "company": { "fr": "EPSI (client Capgemini)", "en": "EPSI (Capgemini client)" },
-    "period": { "fr": "Avr. 2024 – Juil. 2024", "en": "Apr. 2024 – Jul. 2024" },
+    "startDate": "2024-04",
+    "endDate": "2024-07",
+    "kind": "training",
+    "role": { "fr": "Product Owner & Coach Agile (Projet de formation certifiante)", "en": "Product Owner & Agile Coach (Certified Training Capstone)" },
+    "company": { "fr": "EPSI Rennes · Client sponsor Capgemini", "en": "EPSI Rennes · Capgemini Sponsor" },
+    "period": { "fr": "Avr. 2024 – Juil. 2024", "en": "Apr 2024 – Jul 2024" },
     "location": { "fr": "Rennes", "en": "Rennes" },
-    "context": { "fr": "Double rôle PO + Coach Agile sur la livraison d'un CRM sécurisé pour un client grand compte.", "en": "Dual PO + Agile Coach role delivering a secure CRM for a major account." },
+    "context": { "fr": "Double rôle PO + Coach Agile sur la livraison d'un CRM sécurisé dans le cadre d'un projet de formation certifiante.", "en": "Dual PO + Agile Coach role delivering a secure CRM capstone sponsored by Capgemini." },
     "selection": {
       "proofWeight": 7,
       "proofType": "solid",
       "durationMonths": 4,
       "recency": 8,
-      "themes": ["product ownership", "agile", "delivery", "cyber", "tests", "user stories", "it"],
-      "keywords": ["Product Owner", "Coach Agile", "Scrum", "User Stories", "critères d'acceptation", "Postman", "CRM sécurisé", "MVP", "Capgemini", "Orange Cyber"]
+      "themes": ["product ownership", "agile", "delivery", "cyber", "tests", "user stories", "information technology"],
+      "keywords": ["Product Owner", "Coach Agile", "Scrum", "User Stories", "critères d'acceptation", "Postman", "CRM sécurisé", "MVP", "Capgemini", "Orange Cyber", "Agile Coach", "acceptance criteria", "secure CRM", "testing"]
     },
     "stack": { "fr": ["Product Owner", "Coaching Agile", "Scrum", "User Stories", "Tests Postman"], "en": ["Product Owner", "Agile Coaching", "Scrum", "User Stories", "Postman Tests"] },
     "bullets": {
       "fr": [
-        "Double rôle PO + Coach Agile sur 2 équipes ; cérémonies Scrum, User Stories, critères d'acceptation, tests Postman.",
-        "Seul PO ayant livré ses 2 équipes (sur 5), MVP < 2 mois ; félicitations jury (Lead Tech Capgemini + Expert Cyber Orange)."
+        "Double rôle PO + Coach Agile sur 2 équipes Scrum ; cérémonies Scrum, User Stories, critères d'acceptation, tests Postman.",
+        "Livraison des 2 équipes assignées (sur 5) avec un MVP CRM N-tiers sécurisé en moins de 2 mois, saluée par le panel Capgemini et Orange Cyber."
       ],
       "en": [
-        "Dual PO + Agile Coach role across 2 teams; Scrum ceremonies, user stories, acceptance criteria, Postman tests.",
-        "Only PO to deliver both of his teams (out of 5), MVP in < 2 months; jury commendation (Capgemini Lead Tech + Orange Cyber Expert)."
+        "Dual PO + Agile Coach role across 2 Scrum teams; Scrum ceremonies, user stories, acceptance criteria, Postman API testing.",
+        "Delivered both assigned Scrum teams (out of 5 cohort teams) with an N-tier secure CRM MVP in under 2 months, recognized by the Capgemini and Orange Cyber review panel."
       ]
     }
   },
   {
     "id": "gestion-locative",
-    "role": { "fr": "Project Manager — Gestion Locative", "en": "Project Manager, Rental Operations" },
+    "startDate": "2022-07",
+    "endDate": "2023-09",
+    "kind": "independent",
+    "role": { "fr": "Exploitant indépendant — Location courte durée", "en": "Independent Short-Term Rental Operator" },
     "company": { "fr": "Indépendant (EI) | Location Saisonnière", "en": "Self-employed | Short-Term Rental" },
-    "period": { "fr": "Juil. 2022 – Sept. 2023", "en": "Jul. 2022 – Sept. 2023" },
+    "period": { "fr": "Juil. 2022 – Sept. 2023", "en": "Jul 2022 – Sep 2023" },
     "location": { "fr": "Luz-Saint-Sauveur", "en": "Luz-Saint-Sauveur" },
-    "context": { "fr": "Gestion d'actifs locatifs courte durée en autonomie totale, du cycle locatif à la relation client.", "en": "Fully autonomous short-term rental asset management, from the rental cycle to guest relations." },
+    "context": { "fr": "Exploitation de locations courte durée en autonomie totale, du cycle locatif à la relation client.", "en": "Fully autonomous short-term rental operations, from the rental cycle to guest relations." },
     "selection": {
       "proofWeight": 4,
       "proofType": "support",
       "durationMonths": 15,
       "recency": 5,
-      "themes": ["operations", "autonomie", "asset management", "relation client", "coordination", "budget monitoring"],
-      "keywords": ["gestion locative", "asset management", "AirBnB", "autonomie", "coordination", "satisfaction", "occupation", "operations", "stakeholder management"]
+      "themes": ["operations", "autonomie", "rental operations", "relation client", "coordination", "budget monitoring"],
+      "keywords": ["gestion locative", "rental operations", "AirBnB", "autonomie", "autonomy", "coordination", "satisfaction", "occupation", "occupancy", "operations", "stakeholder management", "guest relations"]
     },
-    "stack": { "fr": ["Asset Management", "Coordination logistique", "Relation client", "Ops AirBnB"], "en": ["Asset Management", "Logistics Coordination", "Guest Relations", "Airbnb Ops"] },
+    "stack": { "fr": ["Opérations locatives", "Coordination logistique", "Relation client", "Ops AirBnB"], "en": ["Rental Operations", "Logistics Coordination", "Guest Relations", "Airbnb Ops"] },
     "bullets": {
       "fr": [
-        "Pilotage intégralité du cycle locatif courte durée (AirBnB) en autonomie totale.",
-        "Coordination logistique, maintenance, asset management et interface unique propriétaires/locataires.",
+        "Pilotage de l'intégralité du cycle locatif courte durée (AirBnB) en autonomie totale.",
+        "Coordination logistique, maintenance, opérations et interface unique propriétaires/locataires.",
         "Taux d'occupation >90% en période haute, taux de satisfaction 88%."
       ],
       "en": [
         "Ran the entire short-term rental cycle (Airbnb) end-to-end and fully autonomously.",
-        "Logistics coordination, maintenance and asset management; single point of contact for owners and guests.",
+        "Logistics coordination, maintenance and property operations; single point of contact for owners and guests.",
         "Delivered >90% occupancy in high season and an 88% guest satisfaction rate."
       ]
     }
   },
   {
     "id": "shuhan",
+    "startDate": "2015-06",
+    "endDate": "2020-01",
+    "kind": "employment",
     "role": { "fr": "Resp. Développement Commercial International", "en": "Head of International Business Development" },
     "company": { "fr": "Sichuan Shuhan Plastics (Chine)", "en": "Sichuan Shuhan Plastics (China)" },
-    "period": { "fr": "Juin 2015 – Janv. 2020", "en": "June 2015 – Jan. 2020" },
+    "period": { "fr": "Juin 2015 – Janv. 2020", "en": "Jun 2015 – Jan 2020" },
     "location": { "fr": "Deyang", "en": "Deyang, China" },
     "context": { "fr": "Développement commercial export sur marchés émergents asiatiques, poste exercé 100% en anglais.", "en": "Export business development across emerging Asian markets, role carried out 100% in English." },
     "selection": {
@@ -169,36 +221,42 @@
   },
   {
     "id": "vacorda",
+    "startDate": "2015-01",
+    "endDate": "2015-06",
+    "kind": "employment",
     "role": { "fr": "Chargé de Stratégie Digitale & Business Dev", "en": "Digital Strategy & Business Dev Lead" },
     "company": { "fr": "Vacorda Instruments (Chine)", "en": "Vacorda Instruments (China)" },
-    "period": { "fr": "Janv. 2015 – Juin 2015", "en": "Jan. 2015 – Jun. 2015" },
+    "period": { "fr": "Janv. 2015 – Juin 2015", "en": "Jan 2015 – Jun 2015" },
     "location": { "fr": "Chengdu", "en": "Chengdu, China" },
-    "context": { "fr": "Création d'un écosystème digital from-scratch pour la conquête de la zone francophone.", "en": "Built a digital ecosystem from scratch to enter the French-speaking market." },
+    "context": { "fr": "Création d'un écosystème digital de zéro pour la conquête de la zone francophone.", "en": "Built a digital ecosystem from the ground up to enter the French-speaking market." },
     "selection": {
       "proofWeight": 3,
       "proofType": "support",
       "durationMonths": 6,
       "recency": 2,
       "themes": ["digital", "marketing", "seo", "sea", "lead generation", "international"],
-      "keywords": ["stratégie digitale", "SEO", "SEA", "Google Ads", "lead generation", "francophone", "anglais"]
+      "keywords": ["stratégie digitale", "digital strategy", "SEO", "SEA", "Google Ads", "lead generation", "francophone", "anglais", "b2b"]
     },
     "stack": { "fr": ["Stratégie digitale", "SEO / SEA", "Google Ads", "Lead Generation"], "en": ["Digital Strategy", "SEO / SEA", "Google Ads", "Lead Generation"] },
     "bullets": {
       "fr": [
-        "Création écosystème digital from-scratch, SEO/SEA, lead generation zone francophone.",
+        "Création d'un écosystème digital de zéro, SEO/SEA, lead generation zone francophone.",
         "Gestion budget publicitaire 24k$/an Google Ads ; poste exercé 90% en anglais."
       ],
       "en": [
-        "Built a digital ecosystem from scratch: SEO/SEA and lead generation for the French-speaking market.",
+        "Built a digital ecosystem from the ground up: SEO/SEA and lead generation for the French-speaking market.",
         "Managed a USD 24k/year Google Ads budget; role carried out 90% in English."
       ]
     }
   },
   {
     "id": "diadom",
+    "startDate": "2012-09",
+    "endDate": "2014-10",
+    "kind": "employment",
     "role": { "fr": "Chef de Projet Digital / Business Analyst", "en": "Digital Project Manager / Business Analyst" },
     "company": { "fr": "Diadom SAS", "en": "Diadom SAS" },
-    "period": { "fr": "Sept. 2012 – Oct. 2014", "en": "Sept. 2012 – Oct. 2014" },
+    "period": { "fr": "Sept. 2012 – Oct. 2014", "en": "Sep 2012 – Oct 2014" },
     "location": { "fr": "Montpellier", "en": "Montpellier" },
     "context": { "fr": "MOE d'une refonte e-commerce sponsorisée par la direction générale.", "en": "Project ownership of an e-commerce revamp sponsored by the CEO." },
     "selection": {
@@ -207,7 +265,7 @@
       "durationMonths": 25,
       "recency": 2,
       "themes": ["digital", "business analysis", "project management", "ecommerce", "codir", "seo"],
-      "keywords": ["Chef de Projet Digital", "Business Analyst", "MOE", "e-commerce", "MS Project", "SEO", "SEA", "CODIR", "trafic", "conversion"]
+      "keywords": ["Chef de Projet Digital", "Digital Project Manager", "Business Analyst", "MOE", "e-commerce", "MS Project", "SEO", "SEA", "CODIR", "board reporting", "trafic", "traffic", "conversion"]
     },
     "stack": { "fr": ["Chef de projet", "Business Analysis", "MS Project", "SEO / SEA", "Reporting CODIR"], "en": ["Project Manager", "Business Analysis", "MS Project", "SEO / SEA", "Board Reporting"] },
     "bullets": {
@@ -223,9 +281,12 @@
   },
   {
     "id": "justrade",
+    "startDate": "2011-09",
+    "endDate": "2012-08",
+    "kind": "employment",
     "role": { "fr": "Chargé de Projet Webmarketing — International", "en": "International Webmarketing Project Officer" },
     "company": { "fr": "Justrade International (Chine)", "en": "Justrade International (China)" },
-    "period": { "fr": "Sept. 2011 – Août 2012", "en": "Sept. 2011 – Aug. 2012" },
+    "period": { "fr": "Sept. 2011 – Août 2012", "en": "Sep 2011 – Aug 2012" },
     "location": { "fr": "Yiwu", "en": "Yiwu, China" },
     "context": { "fr": "Coordination d'une refonte web multilingue et du social media bilingue à l'international.", "en": "Coordinating a multilingual website revamp and bilingual social media internationally." },
     "selection": {
@@ -234,7 +295,7 @@
       "durationMonths": 12,
       "recency": 1,
       "themes": ["webmarketing", "international", "coordination", "multilingue", "communication"],
-      "keywords": ["webmarketing", "multilingue", "social media", "coordination", "reporting", "anglais"]
+      "keywords": ["webmarketing", "multilingue", "multilingual", "social media", "coordination", "vendor coordination", "reporting", "anglais", "english"]
     },
     "stack": { "fr": ["Webmarketing", "Coordination prestataires", "Social Media", "International"], "en": ["Webmarketing", "Vendor Coordination", "Social Media", "International"] },
     "bullets": {

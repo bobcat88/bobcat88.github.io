@@ -14,7 +14,7 @@ Up: [[Career - MOC]]
 
 **[[NeoSoft]]** · Octobre 2025 – Décembre 2025 · Brest / Rennes · 2 mois
 
-**Profil** : [Johan PROUST](mailto:johanproust@gmail.com)
+**Profil** : [Johan PROUST](mailto:johanproust@pm.me)
 **Dossier de compétences complet** : [01- Dossier de compétences](https://bobcat88.github.io/cv/premium/cv-premium.html)
 
 ---

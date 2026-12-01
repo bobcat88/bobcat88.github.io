@@ -14,7 +14,7 @@ Up: [[Career - MOC]]
 
 **[[Thales]] ISR** via **[[MIGSO-PCUBED]]** · Octobre 2024 – Octobre 2025 · Brest (multi-sites Groupe) · 1 an
 
-**Profil** : [Johan PROUST](mailto:johanproust@gmail.com)
+**Profil** : [Johan PROUST](mailto:johanproust@pm.me)
 **Dossier de compétences complet** : [01- Dossier de compétences](https://bobcat88.github.io/cv/premium/cv-premium.html)
 
 ---

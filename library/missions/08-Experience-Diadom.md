@@ -14,7 +14,7 @@ Up: [[Career - MOC]]
 
 **[[Diadom|Diadom SAS]]** · Septembre 2012 – Octobre 2014 · Montpellier · 2 ans 1 mois
 
-**Profil** : [Johan PROUST](mailto:johanproust@gmail.com)
+**Profil** : [Johan PROUST](mailto:johanproust@pm.me)
 **Dossier de compétences complet** : [01- Dossier de compétences](https://bobcat88.github.io/cv/premium/cv-premium.html)
 
 ---
@@ -41,7 +41,7 @@ Pilotage d'une **stratégie de modernisation digitale globale** incluant la refo
 ### Stratégie marketing & performance digitale
 
 - **Acquisition & visibilité** : stratégie SEO/SEA, **budget annuel 30 K€**. Création et animation des canaux sociaux pour engagement communautaire.
-- **Communication multicanale** : campagnes emailing et newsletters mensuelles dans un cadre **RGPD strict**.
+- **Communication multicanale** : campagnes emailing et newsletters mensuelles dans le respect du cadre **CNIL / Loi Informatique et Libertés**.
 - **Mesure d'efficacité** : KPI critiques — taux de conversion, **CAC**, panier moyen, positionnement sémantique.
 
 ### Reporting stratégique et aide à la décision

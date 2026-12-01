@@ -14,7 +14,7 @@ Up: [[Career - MOC]]
 
 **[[EPSI]] Rennes** (Projet formation · Client Capgemini) · Avril 2024 – Juillet 2024 · 4 mois
 
-**Profil** : [Johan PROUST](mailto:johanproust@gmail.com)
+**Profil** : [Johan PROUST](mailto:johanproust@pm.me)
 **Dossier de compétences complet** : [01- Dossier de compétences](https://bobcat88.github.io/cv/premium/cv-premium.html)
 
 ---

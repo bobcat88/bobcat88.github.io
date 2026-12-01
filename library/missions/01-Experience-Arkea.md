@@ -12,10 +12,10 @@ Up: [[Career - MOC]]
 
 # 🏦 PMO Stratégique / Business Analyst — Banque de Détail
 
-**[[Credit Mutuel Arkea|Crédit Mutuel Arkéa]]** (Freelance) · Mars 2026 – Présent · Brest
+**[[Credit Mutuel Arkea|Crédit Mutuel Arkéa]]** (Freelance) · Mars 2026 – Sept. 2026 · Brest
 *Mission prévisionnelle 12-18 mois*
 
-**Profil** : [Johan PROUST](mailto:johanproust@gmail.com)
+**Profil** : [Johan PROUST](mailto:johanproust@pm.me)
 **Dossier de compétences complet** : [01- Dossier de compétences](https://bobcat88.github.io/cv/premium/cv-premium.html)
 
 ---
@@ -69,7 +69,7 @@ Enjeu : transformer des intentions stratégiques en un portefeuille d'initiative
 
 | Indicateur | Valeur |
 |---|---|
-| **Gain capacitaire** | 440 à 2 760 h/an évitées selon adoption (≈ 0,24 à 1,52 ETP) |
+| **Gain capacitaire** | 440+ h/an évitées sur le socle PMO déployé (~174 projets actifs) |
 | **Valorisation socle PMO** | 8 à 61 k€/an |
 | **Valorisation globale (+ comités auto)** | **31 à 135 k€/an** |
 | **Effet plateforme** | Valeur croît avec chaque usage branché (CR auto, exports, alertes, graphiques, diffusion email) |
