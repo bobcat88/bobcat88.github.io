@@ -3,66 +3,140 @@
 <title>Johan Proust — Resume (ATS)</title>
 <link rel="stylesheet" href="base.css">
 <style>
-/* ATS-safe sibling of B: single column, selectable text, no text over color blocks,
-   no multi-column flow → parsers extract cleanly. Aubergine accent on white. */
-:root{ --ink:#1c1b22; --muted:#5b6573; --accent:#6d28d9; --plum:#4c1d95; --rule:#e6def7; --soft:#eef0f4; --slate:#334155; }
-/* Margins live on @page so every sheet — including the top of page 2 — gets the
-   same breathing room (same fix as the Dossier). .page just flows the content. */
-@page{ size:A4; margin:8mm 14mm; }
-.page{ padding:0; font-size:9.5pt; line-height:1.34; min-height:auto; overflow:visible; }
-@media print{ .page{ overflow:visible; min-height:auto; } }
-.nm{ font-size:20pt; font-weight:800; color:var(--plum); letter-spacing:.2px; }
-.title{ font-size:10.5pt; font-weight:600; color:var(--ink); margin-top:2pt; }
-.contact{ font-size:8.8pt; color:var(--muted); margin-top:4pt; }
-.contact a{ color:var(--accent); text-decoration:none; }
-h2{ font-size:9.6pt; text-transform:uppercase; letter-spacing:.6px; color:var(--accent); border-bottom:1px solid var(--rule); padding-bottom:1.5pt; margin:3.5pt 0 2.5pt; }
-p.sum{ font-size:9.6pt; }
-.metrics{ margin:0; padding-left:0; list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:0 18pt; } .metrics li{ font-size:9.1pt; margin-bottom:1pt; padding-left:11pt; position:relative; }
-.metrics li::before{ content:"•"; position:absolute; left:2pt; color:var(--accent); }
-.metrics b{ color:var(--slate); }
-.exp{ margin-bottom:2.5pt; page-break-inside:avoid; }
-.exp-head{ display:flex; justify-content:space-between; align-items:baseline; gap:8pt; }
-.exp-role{ font-weight:700; } .exp-role .org{ font-weight:600; color:var(--ink); }
-.exp-meta{ font-size:8.8pt; font-weight:600; color:var(--ink); white-space:nowrap; }
-.exp ul{ margin:1.5pt 0 0 0; padding-left:14pt; } .exp li{ font-size:9pt; margin-bottom:0.5pt; line-height:1.34; }
-.skline{ font-size:9.4pt; } .skline b{ color:var(--slate); }
-.kv{ font-size:9.3pt; margin-bottom:1.5pt; } .kv b{ color:var(--slate); }
-.two{ display:grid; grid-template-columns:1fr 1fr; gap:2pt 18pt; }
-.pp{ font-size:8.7pt; margin-bottom:1pt; line-height:1.28; }
-.pp b{ color:var(--slate); }
+/* ATS-safe single-column flow: native lists, semantic headings, zero absolute/grid positioning */
+@page { size: A4; margin: 10mm 14mm; }
+@page letter { size: letter; margin: 9mm 13mm; }
+body.paper-letter { --paper-width: 215.9mm; }
+body.paper-letter .page { page: letter; }
+.page { padding: 10mm 14mm; font-size: 9.6pt; line-height: 1.38; min-height: auto; overflow: visible; }
+@media print { .page { padding: 0; overflow: visible; min-height: auto; } }
+
+header { margin-bottom: 6pt; }
+h1.nm { font-size: 20pt; font-weight: 800; color: var(--accent-strong); letter-spacing: .2px; line-height: 1.15; }
+.title { font-size: 10.5pt; font-weight: 600; color: var(--ink); margin-top: 2pt; }
+.contact { font-size: 9pt; color: var(--muted); margin-top: 4pt; }
+.contact a { color: var(--accent); text-decoration: none; }
+
+h2 {
+  font-size: 9.8pt; text-transform: uppercase; letter-spacing: .6px;
+  color: var(--accent); border-bottom: 1px solid var(--rule);
+  padding-bottom: 2pt; margin: 8pt 0 4pt;
+  break-after: avoid; page-break-after: avoid;
+}
+h3 {
+  font-size: 9.8pt; font-weight: 700; color: var(--ink); margin: 0;
+  break-after: avoid; page-break-after: avoid;
+}
+p.sum { font-size: 9.3pt; line-height: 1.38; margin-bottom: 4pt; }
+
+ul.clean { margin: 2pt 0 4pt; padding-left: 14pt; list-style-type: disc; }
+ul.clean li { font-size: 9.2pt; margin-bottom: 1.5pt; line-height: 1.36; }
+ul.clean li::marker { color: var(--accent); }
+ul.clean b { color: var(--slate); }
+
+.exp { margin-bottom: 6pt; break-inside: avoid; page-break-inside: avoid; }
+.exp-head {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 10pt; margin-bottom: 1.5pt;
+  break-after: avoid; page-break-after: avoid;
+}
+.exp-role { flex: 1 1 auto; }
+.exp-role .org { font-weight: 600; color: var(--muted); }
+.exp-meta { font-size: 8.8pt; font-weight: 600; color: var(--slate); white-space: nowrap; text-align: right; flex: 0 0 auto; }
+.exp ul { margin: 1.5pt 0 0 0; padding-left: 14pt; list-style-type: disc; }
+.exp li { font-size: 9.1pt; margin-bottom: 1pt; line-height: 1.36; }
+.exp li::marker { color: var(--accent); }
+
+.kv { font-size: 9.2pt; margin-bottom: 2pt; }
+.kv b { color: var(--slate); }
 </style></head><body>
 <div class="toolbar no-print"><button onclick="print()">Print / PDF</button></div>
 <main class="page">
-  <div class="nm" id="name"></div>
-  <div class="title" id="title"></div>
-  <div class="contact" id="contact"></div>
+  <header>
+    <h1 class="nm" id="name"></h1>
+    <div class="title" id="title"></div>
+    <div class="contact" id="contact"></div>
+  </header>
 
-  <h2>Profile</h2><p class="sum" id="summary"></p>
-  <h2>Key Results</h2><ul class="metrics" id="metrics"></ul>
-  <h2>Skills</h2><div id="skills"></div>
-  <h2>Professional Experience</h2><div id="exp"></div>
-  <h2>Education</h2><div class="two" id="edu"></div>
-  <section id="pp-sec" hidden><h2>Personal AI / Data Projects</h2><div id="passionProjects"></div></section>
-  <h2>Languages</h2><div id="lang"></div>
-  <section id="ref-sec" hidden><h2>References</h2><div id="referents"></div></section>
+  <h2 id="h-profile">Profil</h2><p class="sum" id="summary"></p>
+  <h2 id="h-metrics">Résultats clés</h2><ul class="clean" id="metrics"></ul>
+  <h2 id="h-skills">Compétences</h2><ul class="clean" id="skills"></ul>
+  <h2 id="h-exp">Expérience professionnelle</h2><div id="exp"></div>
+  <section id="earlier-sec" hidden><h2 id="h-earlier">Parcours antérieur</h2><ul class="clean" id="earlier"></ul></section>
+  <h2 id="h-edu">Formation</h2><ul class="clean" id="edu"></ul>
+  <section id="cert-sec" hidden><h2 id="h-cert">Certifications</h2><ul class="clean" id="certs"></ul></section>
+  <section id="pp-sec" hidden><h2 id="h-pp">Personal AI / Data Projects</h2><ul class="clean" id="passionProjects"></ul></section>
+  <h2 id="h-lang">Langues</h2><div id="lang"></div>
 </main>
-<script src="data.js?b=2"></script>
+<script src="data.js"></script>
 <script>
-const d=window.CV_DATA, $=id=>document.getElementById(id);
-$("name").textContent=d.name; $("title").textContent=d.title;
-$("contact").innerHTML=d.contact.map(([k,t,h])=>`${k} : ${h?`<a href="${h}">${t}</a>`:t}`).join(" &nbsp;|&nbsp; ");
-$("summary").textContent=d.summary;
-$("metrics").innerHTML=d.metrics.map(([v,l,c])=>`<li><b>${v}</b>, ${l} (${c})</li>`).join("");
-$("skills").innerHTML=d.skillGroups.map(([g,arr])=>`<div class="skline"><b>${g} :</b> ${arr.join(", ")}</div>`).join("");
-// ATS keeps keyword density while protecting page fit: keep full proof on the two closest roles.
-$("exp").innerHTML=d.experience.map(([r,o,dt,loc,b],i)=>{const bl=i>=2?b.slice(0,1):b;return `<div class="exp"><div class="exp-head"><div class="exp-role">${r} <span class="org">| ${o}</span></div><div class="exp-meta">${dt} · ${loc}</div></div><ul>${bl.map(x=>`<li>${x}</li>`).join("")}</ul></div>`;}).join("");
-$("edu").innerHTML=d.education.map(([y,t,s])=>`<div class="kv"><b>${y}</b> · ${t}${s?" | "+s:""}</div>`).join("");
-const pps=d.passionProjects||[];
-if(pps.length){
-  const tags=[...new Set(pps.flatMap(p=>p.tags||[]))].slice(0,6).join(", ");
-  $("passionProjects").innerHTML=`<div class="pp"><b>${pps.map(p=>p.name).join(" · ")} :</b> ${tags}</div>`;
-  $("pp-sec").hidden=false;
+const d = window.CV_DATA || {};
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "")
+  .replace(/&/g, "&amp;")
+  .replace(/</g, "&lt;")
+  .replace(/>/g, "&gt;")
+  .replace(/"/g, "&quot;");
+
+if (d.lang) document.documentElement.lang = d.lang;
+if (d.paper === "letter") document.body.classList.add("paper-letter");
+const isEn = document.documentElement.lang === "en";
+const colon = d.ui?.colon || (isEn ? ": " : " : ");
+
+if (isEn) {
+  $("h-profile").textContent = "Profile";
+  $("h-metrics").textContent = "Key Results";
+  $("h-skills").textContent = "Skills";
+  $("h-exp").textContent = "Professional Experience";
+  $("h-earlier").textContent = "Earlier Experience";
+  $("h-edu").textContent = "Education";
+  $("h-cert").textContent = "Certifications";
+  $("h-pp").textContent = "Personal AI / Data Projects";
+  $("h-lang").textContent = "Languages";
 }
-$("lang").innerHTML=`<div class="kv">${d.languages.map(([l,v])=>`<b>${l}</b>, ${v}`).join(" &nbsp;·&nbsp; ")}</div>`;
-// ATS stays one page and parser-focused. Detailed references live in the HR/premium CV.
+
+$("name").textContent = d.name || "";
+$("title").textContent = d.title || "";
+$("contact").innerHTML = (d.contact || [])
+  .map(([, t, h]) => h ? `<a href="${esc(h)}">${esc(t)}</a>` : esc(t))
+  .join(" &nbsp;|&nbsp; ");
+$("summary").textContent = d.summary || "";
+$("metrics").innerHTML = (d.metrics || [])
+  .map(([v, l, c]) => `<li><b>${esc(v)}</b>, ${esc(l)}${c ? ` (${esc(c)})` : ""}</li>`)
+  .join("");
+$("skills").innerHTML = (d.skillGroups || [])
+  .map(([g, arr]) => `<li><b>${esc(g)}${esc(colon)}</b>${(arr || []).map(esc).join(", ")}</li>`)
+  .join("");
+$("exp").innerHTML = (d.experience || [])
+  .map(([r, o, dt, loc, b]) => `<article class="exp"><div class="exp-head"><h3 class="exp-role">${esc(r)} <span class="org">| ${esc(o)}</span></h3><div class="exp-meta">${esc(dt)}${loc ? ` · ${esc(loc)}` : ""}</div></div><ul>${(b || []).map(x => `<li>${esc(x)}</li>`).join("")}</ul></article>`)
+  .join("");
+
+const earlier = d.earlierExperience || [];
+if (earlier.length) {
+  $("earlier").innerHTML = earlier
+    .map(([r, o, dt, loc]) => `<li><b>${esc(r)}</b> | ${esc(o)} · ${esc(dt)}${loc ? ` (${esc(loc)})` : ""}</li>`)
+    .join("");
+  $("earlier-sec").hidden = false;
+}
+
+$("edu").innerHTML = (d.education || [])
+  .map(([y, t, s]) => `<li><b>${esc(y)}</b> · ${esc(t)}${s ? ` | ${esc(s)}` : ""}</li>`)
+  .join("");
+
+const certs = d.certifications || [];
+if (certs.length) {
+  $("certs").innerHTML = certs
+    .map(c => Array.isArray(c) ? `<li><b>${esc(c[0])}</b> · ${esc(c[1])}${c[2] ? ` | ${esc(c[2])}` : ""}</li>` : `<li>${esc(c)}</li>`)
+    .join("");
+  $("cert-sec").hidden = false;
+}
+
+const pps = d.passionProjects || [];
+if (pps.length) {
+  $("passionProjects").innerHTML = pps
+    .map(p => `<li><b>${esc(p.name)}${esc(colon)}</b>${esc(p.proof)}${p.tags && p.tags.length ? ` <i>(${p.tags.map(esc).join(" · ")})</i>` : ""}</li>`)
+    .join("");
+  $("pp-sec").hidden = false;
+}
+
+$("lang").innerHTML = `<div class="kv">${(d.languages || []).map(([l, v]) => `<b>${esc(l)}</b>, ${esc(v)}`).join(" &nbsp;·&nbsp; ")}</div>`;
 </script></body></html>

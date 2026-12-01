@@ -1,4 +1,6 @@
 window.CV_DATA = {
+  "lang": "fr",
+  "paper": "a4",
   "name": "Johan PROUST",
   "photo": "johan-proust.webp",
   "first": "Johan",
@@ -16,7 +18,7 @@ window.CV_DATA = {
     [
       "Téléphone",
       "07 45 65 45 82",
-      null
+      "tel:+33745654582"
     ],
     [
       "Email",
@@ -25,54 +27,69 @@ window.CV_DATA = {
     ],
     [
       "LinkedIn",
-      "in/johan-proust",
+      "linkedin.com/in/johan-proust",
       "https://www.linkedin.com/in/johan-proust/"
     ],
     [
       "Portfolio",
-      "johanproust.me",
+      "bobcat88.github.io",
       "https://bobcat88.github.io/"
     ]
   ],
   "summary": "Senior PMO et Product Owner, 13 ans d'expérience dont 7 ans en Asie, sur tout le cycle projet, du cadrage stratégique (Business Analysis) au pilotage opérationnel (PMO) jusqu'à la livraison produit (Product Ownership). Profil hybride tech × business, factuel et participatif : aussi à l'aise pour fiabiliser des arbitrages en COMEX que pour coder l'outil PMO qui les rend pilotables.",
   "metrics": [
     [
+      "~174 projets · 440+ h/an",
+      "Gouvernance & app PMO déployée",
+      "Crédit Mutuel Arkéa"
+    ],
+    [
       "> 1 Md€",
-      "Portefeuilles pilotés",
-      "Défense, Thales ISR"
+      "Portefeuille Défense appuyé",
+      "Défense · Thales ISR"
     ],
     [
-      "5% → 20% (~15M$)",
-      "CA Export piloté",
-      "Sichuan Shuhan Plastics"
-    ],
-    [
-      "+196% trafic / +23% conversion",
-      "Refonte e-commerce",
-      "Diadom"
-    ],
-    [
-      "3h → 15 min / offre (-92%)",
-      "Industrialisation risques",
+      "3h -> 15 min / offre (-92%)",
+      "Automatisation risques ROR",
       "Thales ISR"
     ],
     [
-      "440–2760 h/an (~31–135 k€/an)",
-      "Gain capacitaire PMO",
-      "Crédit Mutuel Arkéa"
+      "5% -> 20% (~15 M$)",
+      "CA Export développé",
+      "Sichuan Shuhan Plastics"
     ]
   ],
   "referents": [],
   "experience": [
     [
-      "PMO Stratégique / Business Analyst",
-      "Crédit Mutuel Arkéa | Banque de Détail",
-      "Mars 2026 - Présent",
+      "Business Partner IA",
+      "Crédit Mutuel Arkéa | Innovation et Data Office",
+      "Sept. 2026 - Présent",
       "Brest",
       [
-        "Cadre commun de qualification des initiatives du Plan stratégique (12-18 mois), alignant marketing, data, expérience client et process.",
+        "Assurer le rôle d'interlocuteur unique entre les entités métier et l'IA Factory : qualification des cas d'usage, cadrage des besoins et suivi des engagements de livraison.",
+        "Piloter les revues hebdomadaires de portefeuille avec les directions de service et de département : levée des blocages, affectation des porteurs et jalons, suivi du respect des délais.",
+        "Cartographier le processus Business Partner IA de bout en bout (baseline validée oct. 2026) et concevoir un processus cible assisté par agents.",
+        "Concevoir et valider 14 skills d'agents IA réutilisables ainsi que 14 supports d'acculturation métier sur 121 scénarios de test en vue du déploiement pilote."
+      ],
+      "Business Partner IA du service Data et IA Responsable, entre les entités métier et l'IA Factory.",
+      [
+        "Business Partnering IA",
+        "Qualification de cas d'usage",
+        "Skills d'agents IA",
+        "Cartographie de processus",
+        "Gouvernance"
+      ]
+    ],
+    [
+      "PMO Stratégique / Business Analyst (Freelance)",
+      "Crédit Mutuel Arkéa | Banque de Détail",
+      "Mars 2026 - Sept. 2026",
+      "Brest",
+      [
+        "Cadre commun de qualification sur ~174 projets actifs répartis sur 3 niveaux de gouvernance du Plan stratégique (12-18 mois), alignant marketing, data, expérience client et process.",
         "Application PMO sur mesure (Apps Script : Kanban, KPI, jalons, alertes) + POC génération auto de comptes rendus.",
-        "Gain capacitaire estimé 440-2760 h/an (~31-135 k€/an), traçabilité des décisions, effet plateforme."
+        "Gain capacitaire estimé à 440+ h/an sur le socle PMO déployé (~174 initiatives actives), complété par un POC d'automatisation des comptes rendus de comité."
       ],
       "Direction d'un cadre commun de pilotage des initiatives du Plan stratégique en banque de détail.",
       [
@@ -90,7 +107,7 @@ window.CV_DATA = {
       "Oct. 2025 - Déc. 2025",
       "Brest / Rennes",
       [
-        "Design Thinking, prototypage Figma, parcours UX/UI, backlog Kanban itératif, facilitation Dev-Design.",
+        "Animer des ateliers Design Thinking, concevoir le prototypage Figma et les parcours UX/UI, structurer le backlog Kanban et faciliter l'alignement Dev-Design.",
         "POC validé + prototype livré + roadmap MVP exploitable sans retro-cadrage."
       ],
       "Cadrage amont et prototypage d'un MVP d'application interne métier.",
@@ -108,9 +125,9 @@ window.CV_DATA = {
       "Oct. 2024 - Oct. 2025",
       "Brest",
       [
-        "Portefeuille +50 offres Défense multi-milieux, budgets jusqu'à >1Md€ ; pilotage financier RC/NRC, optimisation marge.",
+        "Appui à 4 Bid Managers sur un portefeuille de +50 offres Défense multi-milieux (offres jusqu'à >1Md€) : pilotage financier RC/NRC et analyse de marge.",
         "Industrialisation Excel/VBA de la gestion des risques (ROR) : 3h -> 15 min par offre (-92%).",
-        "RETEX stratégique mandaté par la GBU ISR, rapport CODIR ; « au-dessus des attentes sur 7 livrables / 10 »."
+        "Audit post-offre Win-Rate mandaté par la division Défense auprès du CODIR ; « au-dessus des attentes sur 7 livrables / 10 »."
       ],
       "Support bid management sur un portefeuille d'offres Défense multi-milieux à forts enjeux financiers.",
       [
@@ -123,36 +140,18 @@ window.CV_DATA = {
       ]
     ],
     [
-      "Product Owner + Coach Agile | CRM sécurisé",
-      "EPSI (client Capgemini)",
-      "Avr. 2024 - Juil. 2024",
-      "Rennes",
-      [
-        "Double rôle PO + Coach Agile sur 2 équipes ; cérémonies Scrum, User Stories, critères d'acceptation, tests Postman.",
-        "Seul PO ayant livré ses 2 équipes (sur 5), MVP < 2 mois ; félicitations jury (Lead Tech Capgemini + Expert Cyber Orange)."
-      ],
-      "Double rôle PO + Coach Agile sur la livraison d'un CRM sécurisé pour un client grand compte.",
-      [
-        "Product Owner",
-        "Coaching Agile",
-        "Scrum",
-        "User Stories",
-        "Tests Postman"
-      ]
-    ],
-    [
-      "Project Manager, Gestion Locative",
+      "Exploitant indépendant, Location courte durée",
       "Indépendant (EI) | Location Saisonnière",
       "Juil. 2022 - Sept. 2023",
       "Luz-Saint-Sauveur",
       [
-        "Pilotage intégralité du cycle locatif courte durée (AirBnB) en autonomie totale.",
-        "Coordination logistique, maintenance, asset management et interface unique propriétaires/locataires.",
+        "Pilotage de l'intégralité du cycle locatif courte durée (AirBnB) en autonomie totale.",
+        "Coordination logistique, maintenance, opérations et interface unique propriétaires/locataires.",
         "Taux d'occupation >90% en période haute, taux de satisfaction 88%."
       ],
-      "Gestion d'actifs locatifs courte durée en autonomie totale, du cycle locatif à la relation client.",
+      "Exploitation de locations courte durée en autonomie totale, du cycle locatif à la relation client.",
       [
-        "Asset Management",
+        "Opérations locatives",
         "Coordination logistique",
         "Relation client",
         "Ops AirBnB"
@@ -181,10 +180,10 @@ window.CV_DATA = {
       "Janv. 2015 - Juin 2015",
       "Chengdu",
       [
-        "Création écosystème digital from-scratch, SEO/SEA, lead generation zone francophone.",
+        "Création d'un écosystème digital de zéro, SEO/SEA, lead generation zone francophone.",
         "Gestion budget publicitaire 24k$/an Google Ads ; poste exercé 90% en anglais."
       ],
-      "Création d'un écosystème digital from-scratch pour la conquête de la zone francophone.",
+      "Création d'un écosystème digital de zéro pour la conquête de la zone francophone.",
       [
         "Stratégie digitale",
         "SEO / SEA",
@@ -228,6 +227,7 @@ window.CV_DATA = {
       ]
     ]
   ],
+  "earlierExperience": [],
   "passionProjects": [
     {
       "name": "Système d'aide à la décision de carrière",
@@ -241,7 +241,7 @@ window.CV_DATA = {
       ]
     },
     {
-      "name": "Stack trading algorithmique",
+      "name": "Stack de trading algorithmique & télémétrie",
       "proof": "Stack personnel de trading algorithmique, screening et automatisation investisseur : backtests, live sentinel, télémétrie, baselines de performance, intégrations broker et boucle d'apprentissage pour revue de stratégie.",
       "signal": "Applies systems thinking to finance through hypothesis testing, telemetry, scenario comparison, automation and evidence-based decisions.",
       "tags": [
@@ -259,7 +259,13 @@ window.CV_DATA = {
         "Contrôle de gestion projet (EVM, WBS/OBS)",
         "Management des risques (ROR, EMV)",
         "Pilotage financier d'offres (RC/NRC, Fixed Price/Cost-Plus)",
-        "Planification stratégique (chemin critique, jalons Gate)"
+        "Planification stratégique (chemin critique, jalons Gate)",
+        "Reporting COPIL/COMEX/CODIR",
+        "Standardisation documentaire & templates",
+        "RETEX / Post-Mortem stratégique",
+        "Gouvernance EIM/GED (\"Besoin de Savoir\")",
+        "Planification de charge & capacité",
+        "Gestion de configuration & traçabilité (As-Built, As-Designed, ECP/ECR)"
       ]
     ],
     [
@@ -268,7 +274,12 @@ window.CV_DATA = {
         "Cadrage amont (ateliers, cahier des charges, specs)",
         "Backlog & User Stories (INVEST)",
         "Pilotage MVP",
-        "Coach Agile (Scrum/Kanban)"
+        "Coach Agile (Scrum/Kanban)",
+        "Design Thinking / prototypage Figma",
+        "Critères d'acceptation & pilotage tests (Postman)",
+        "Conduite du changement / Key User",
+        "Facilitation d'ateliers & Design Sprint",
+        "Spécification fonctionnelle & technique"
       ]
     ],
     [
@@ -277,7 +288,13 @@ window.CV_DATA = {
         "Apps Script (apps PMO sur mesure)",
         "VBA / Excel (industrialisation)",
         "Java / Spring Boot",
-        "SQL (MySQL, MongoDB)"
+        "SQL (MySQL) / NoSQL (MongoDB)",
+        "HTML/CSS/JS",
+        "Python",
+        "Modélisation workflows & optimisation process",
+        "Data & KPI (dashboards, PowerBI)",
+        "Administration systèmes (Linux/Windows)",
+        "Conception & requêtage d'APIs REST"
       ]
     ],
     [
@@ -285,8 +302,10 @@ window.CV_DATA = {
       [
         "Conception d'agents IA personnels",
         "Intégration LLMs / MCP / prompt engineering",
-        "Veille architecture AI",
-        "Orchestration de systèmes multi-agents"
+        "Évaluation d'outillage & workflows IA",
+        "Orchestration de systèmes multi-agents",
+        "Model Context Protocol (MCP)",
+        "Audit d'invite (Prompt Security & Hardening)"
       ]
     ],
     [
@@ -295,7 +314,11 @@ window.CV_DATA = {
         "Développement commercial international",
         "Stratégie SEO/SEA",
         "Négociation contrats internationaux (SAP Ariba)",
-        "Déploiement plateformes web multilingues"
+        "Déploiement plateformes web multilingues",
+        "Gestion locative & opérations (end-to-end)",
+        "Gestion budgétaire marketing",
+        "E-commerce Project Management",
+        "Business development B2B"
       ]
     ],
     [
@@ -304,7 +327,9 @@ window.CV_DATA = {
         "Management multiculturel",
         "Bilingue EN/FR (C1-C2)",
         "Traducteur tech ↔ business",
-        "Autonomie totale / builder-operator"
+        "Autonomie totale / builder-operator",
+        "Facilitation transverse & médiation",
+        "Gestion de crise & Task Force leadership"
       ]
     ]
   ],
@@ -331,7 +356,7 @@ window.CV_DATA = {
     "Apps Script (apps PMO sur mesure)",
     "VBA / Excel (industrialisation)",
     "Java / Spring Boot",
-    "SQL (MySQL, MongoDB)",
+    "SQL (MySQL) / NoSQL (MongoDB)",
     "HTML/CSS/JS",
     "Python",
     "Modélisation workflows & optimisation process",
@@ -340,7 +365,7 @@ window.CV_DATA = {
     "Conception & requêtage d'APIs REST",
     "Conception d'agents IA personnels",
     "Intégration LLMs / MCP / prompt engineering",
-    "Veille architecture AI",
+    "Évaluation d'outillage & workflows IA",
     "Orchestration de systèmes multi-agents",
     "Model Context Protocol (MCP)",
     "Audit d'invite (Prompt Security & Hardening)",
@@ -348,7 +373,7 @@ window.CV_DATA = {
     "Stratégie SEO/SEA",
     "Négociation contrats internationaux (SAP Ariba)",
     "Déploiement plateformes web multilingues",
-    "Asset / gestion locative (end-to-end)",
+    "Gestion locative & opérations (end-to-end)",
     "Gestion budgétaire marketing",
     "E-commerce Project Management",
     "Business development B2B",
@@ -357,29 +382,25 @@ window.CV_DATA = {
     "Traducteur tech ↔ business",
     "Autonomie totale / builder-operator",
     "Facilitation transverse & médiation",
-    "Gestion de crise & Task Force leadership",
-    "Rigueur & pragmatisme"
+    "Gestion de crise & Task Force leadership"
   ],
   "education": [
     [
-      "2014",
-      "Master 2, Gestion de Projet IT & Business Intelligence",
-      "ESC Montpellier (Bac+5)"
-    ],
-    [
       "2024",
-      "Développeur Cybersécurité",
+      "Développeur Cybersécurité (RNCP)",
       "EPSI Rennes"
     ],
     [
-      "2024",
-      "Certified Agile Master (Scrum / Kanban)",
-      ""
-    ],
+      "2014",
+      "Master 2, Gestion de Projet IT & Business Intelligence",
+      "Montpellier Business School (ESC)"
+    ]
+  ],
+  "certifications": [
     [
       "2024",
-      "Career Essentials in Project Management",
-      "LinkedIn Learning · Microsoft"
+      "Certified Agile Master (Scrum / Kanban)",
+      "Certification professionnelle, Scrum & Kanban"
     ],
     [
       "2023",
@@ -416,7 +437,7 @@ window.CV_DATA = {
     ]
   ],
   "pitch": {
-    "p30": "Senior PMO & Product Owner, 13 ans dont 7 en Asie. J'entre dans des environnements complexes (défense, banque, industrie cross-culturelle, fintech) et j'en fais des systèmes pilotables : gouvernance, processus, données, équipes, IA. Profil hybride tech × business : je structure en COMEX comme je code l'outil qui exécute.",
+    "p30": "Senior PMO & Product Owner, 13 ans dont 7 en Asie. J'entre dans des environnements complexes (défense, banque, industrie cross-culturelle) et j'en fais des systèmes pilotables : gouvernance, processus, données, équipes, IA. Profil hybride tech × business : je structure en COMEX comme je code l'outil qui exécute.",
     "solve": [
       "Programmes exposés & arbitrages à structurer",
       "Gouvernance & pilotage de portefeuilles à risque",
@@ -427,10 +448,10 @@ window.CV_DATA = {
     "seek": [
       "Sujets où complexité humaine + technique se rejoignent",
       "Mission > intitulé de poste",
-      "Freelance (TJM 465 €/j) ou CDI (~55-62 k€, ouvert)",
       "Impact mesurable, autonomie, exposition stratégique"
     ]
   },
+  "salaryExpectation": null,
   "ui": {
     "profile": "Profil",
     "keyResults": "Résultats clés",
@@ -449,6 +470,7 @@ window.CV_DATA = {
     "resumeTitleAts": "CV ATS",
     "resumeTitlePremium": "CV",
     "dossierTitle": "Dossier de Compétences",
+    "colon": " : ",
     "quoteOpen": "« ",
     "quoteClose": " »",
     "contactLabels": {
@@ -456,7 +478,10 @@ window.CV_DATA = {
       "phone": "Téléphone",
       "email": "Email",
       "linkedin": "LinkedIn",
-      "portfolio": "Portfolio"
+      "portfolio": "Portfolio",
+      "citizenship": "Citoyenneté",
+      "residence": "Résidence actuelle",
+      "relocation": "Mobilité"
     },
     "factsExperience": "Expérience",
     "factsAsiaExpat": "Asie · Expat",
@@ -466,7 +491,8 @@ window.CV_DATA = {
     "sections": {
       "hook": "Angle lettre / pitch",
       "fit": "Fit analysis",
-      "value": "Angle de positionnement"
+      "value": "Angle de positionnement",
+      "letter": "Lettre de motivation"
     },
     "letter": {
       "recipient": "Madame, Monsieur, le Responsable du Recrutement",
@@ -478,6 +504,7 @@ window.CV_DATA = {
       "wouldLike": "Je serais ravi d'échanger sur la manière dont je peux contribuer à",
       "availabilityPrefix": "Disponible",
       "priorityNote": "j'attache plus d'importance à l'adéquation de la mission qu'au format.",
+      "salaryLead": "Ma prétention salariale se situe autour de",
       "regards": "Dans l'attente de votre retour, je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.",
       "defaultHook": "Je souhaite proposer ma candidature pour ce rôle.",
       "defaultFit": "Mon parcours PMO / Business Analyst couvre le cadrage, le pilotage et la livraison de projets transverses.",

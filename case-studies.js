@@ -25,12 +25,47 @@ window.CASE_STUDIES = {
     }
   },
   "cases": {
+    "arkea-bp-ia": {
+      "accent": "#ef4444",
+      "doc": "missions/index.html?id=arkea-bp-ia",
+      "kicker": {
+        "fr": "Crédit Mutuel Arkéa · Sept. 2026 → Présent",
+        "en": "Crédit Mutuel Arkéa · Sep 2026 → Present"
+      },
+      "role": {
+        "fr": "Business Partner IA — Innovation et Data Office",
+        "en": "AI Business Partner — Innovation & Data Office"
+      },
+      "context": {
+        "fr": "Interface entre les entités métier et l'IA Factory au sein du service Data et IA Responsable.",
+        "en": "Bridging business entities and the AI Factory within the Data & Responsible AI service."
+      },
+      "problem": {
+        "fr": "Besoin de structurer la qualification des cas d'usage IA, le suivi des engagements de livraison et l'outillage du processus Business Partner.",
+        "en": "Need to structure AI use-case qualification, delivery commitment tracking, and Business Partner workflow tooling."
+      },
+      "approach": {
+        "fr": "Cartographie E2E du processus Business Partner IA (baseline validée oct. 2026), pilotage hebdomadaire du portefeuille et conception de 14 skills d'agents IA testés sur 121 scénarios.",
+        "en": "End-to-end AI Business Partner process mapping (baseline validated Oct 2026), weekly portfolio governance, and 14 AI agent skills validated across 121 test scenarios."
+      },
+      "results": {
+        "fr": "14 skills d'agents IA et 14 supports d'acculturation validés sur 121 scénarios en vue du déploiement pilote.",
+        "en": "14 AI agent skills and 14 enablement decks validated across 121 test scenarios ahead of pilot rollout."
+      },
+      "stack": [
+        "AI Business Partnering",
+        "Use-case Qualification",
+        "AI Agent Skills",
+        "Process Mapping",
+        "Governance"
+      ]
+    },
     "arkea": {
       "accent": "#ef4444",
       "doc": "missions/index.html?id=arkea",
       "kicker": {
-        "fr": "Crédit Mutuel Arkéa · Mars 2026 → Présent",
-        "en": "Crédit Mutuel Arkéa · Mar 2026 → Present"
+        "fr": "Crédit Mutuel Arkéa · Mars 2026 → Sept. 2026",
+        "en": "Crédit Mutuel Arkéa · Mar 2026 → Sep 2026"
       },
       "role": {
         "fr": "PMO Stratégique & Business Analyst — Banque de Détail",
@@ -64,13 +99,13 @@ window.CASE_STUDIES = {
         "fr": [
           "Pilotage de portefeuille industrialisé : Kanban, KPI, jalons, alertes, comités automatisés.",
           "Traçabilité des décisions sur 3 niveaux de gouvernance.",
-          "Gain capacitaire ~1 ETP/an, valorisation 31-135 k€/an.",
+          "Gain capacitaire estimé à 440+ h/an sur le socle PMO déployé (~174 projets actifs).",
           "Système maintenable par le métier — objectif « après mon départ » atteint par design."
         ],
         "en": [
           "Industrialized portfolio steering: Kanban, KPIs, milestones, alerts, automated committees.",
           "Decision traceability across 3 governance levels.",
-          "Capacity gain ~1 FTE/year, value €31-135k/year.",
+          "Estimated 440+ h/year capacity gain on the deployed PMO platform (~174 active projects).",
           "System maintainable by the business — the after-I'm-gone goal met by design."
         ]
       },
@@ -316,19 +351,19 @@ window.CASE_STUDIES = {
         "en": "Chinese industrial SME over-dependent on its domestic market, exports limited to 5% of revenue. Role operated 100% in English."
       },
       "problem": {
-        "fr": "Construire une force de vente export from-scratch sur des marchés émergents asiatiques culturellement hétérogènes.",
+        "fr": "Construire une force de vente export de zéro sur des marchés émergents asiatiques culturellement hétérogènes.",
         "en": "Build an export sales force from scratch across culturally heterogeneous emerging Asian markets."
       },
       "results": {
         "fr": [
           "Part export 5% → 20% du CA (~15M$ en 2019).",
           "Management d'une équipe multiculturelle de 5.",
-          "Présence opérée sur 7 marchés (Chine, Malaisie, Cambodge, Indonésie…)."
+          "Présence opérée sur 4 marchés asiatiques (Chine, Malaisie, Cambodge, Indonésie)."
         ],
         "en": [
           "Export revenue 5% → 20% of total (~$15M in 2019).",
           "Managed a multicultural team of 5.",
-          "Presence operated across 7 markets (China, Malaysia, Cambodia, Indonesia…)."
+          "Presence operated across 4 Asian markets (China, Malaysia, Cambodia, Indonesia)."
         ]
       },
       "stack": [
@@ -350,12 +385,12 @@ window.CASE_STUDIES = {
         "en": "Digital Strategy & Business Development"
       },
       "context": {
-        "fr": "Création d'un écosystème digital from-scratch pour conquérir la zone francophone. Poste exercé 90% en anglais.",
+        "fr": "Création d'un écosystème digital de zéro pour conquérir la zone francophone. Poste exercé 90% en anglais.",
         "en": "Built a digital ecosystem from scratch to win French-speaking markets. Role operated 90% in English."
       },
       "results": {
         "fr": [
-          "Écosystème digital créé from-scratch (SEO/SEA, lead gen).",
+          "Écosystème digital créé de zéro (SEO/SEA, lead gen).",
           "Budget publicitaire 24k$/an piloté (Google Ads).",
           "Génération de leads sur la zone francophone."
         ],

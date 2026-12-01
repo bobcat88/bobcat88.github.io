@@ -51,9 +51,17 @@ Johan provides an offer (URL or pasted text).
    Present only after ≥ 9.5, with a `[QLoop Result]` summary (iterations, initial vs final, biggest flaw caught).
    **Re-run the full visual review after ANY late edit** (e.g. adding a References block) — vertical page-fit alone is not enough.
 
-6. **Photo.** Embed the round tuxedo `johan-proust.webp` (premium CV + lettre + pitch), same clean look as the online resume. **ATS CV = no photo** (parser-safe).
+6. **Photo gating.**
+   - **ATS CV**: never includes a photo (`photo: null`).
+   - **EN / US / UK / CA / IE / AU / NZ / US-tech (e.g. SpaceX, xAI)**: photo is omitted by default unless `include_photo: true` is explicitly set in `offer.md` frontmatter or `offer-profile.json`.
+   - **FR generic dossier & FR-language tailored CVs**: includes `johan-proust.webp` by default unless `include_photo: false` is set.
 
-7. **Output + print.** Bundle in the application folder: `cv-premium.html`, `cv-ats.html`, `lettre.html`, `pitch.html`, `gap-analysis.md`. Print each to A4 PDF for submission.
+7. **Tailoring contract (`offer.md` frontmatter & `offer-profile.json`).**
+   - `offer.md` frontmatter supports `cv_title`, `cv_summary`, `cv_brand`, `cv_skill_first`, `cv_skills`, `cv_location`, `relocation_note`, `include_photo`, `paper`, `passion_projects`, `passion_project_ids`, `experience_ids`, `salary_requested`, `salary_expectation`, `ats_max_pages`.
+   - Optional sibling `offer-profile.json` next to `offer.md` may provide structured overrides, **never** overriding immutable factual fields (`period`, `startDate`, `endDate`, `company`, `kind`).
+   - All `--offer` paths must resolve strictly inside the private `application/` symlink.
+
+8. **Output + print + QA gate.** Render with `bun factory/render.js --offer <path> --pdf` (use `--only cv,ats,lm,pitch,all` and `--paper a4|letter` as needed). The automated QA gate verifies: PDF ≤ 1 MB, zero horizontal overflow, page limits (`lm`/`pitch` ≤ 1, `ats` ≤ `ats_max_pages` or 2, tailored `cv` ≤ 2, generic `dossier` ≤ 3), and non-empty `pdftotext -raw` extraction.
 
 ## Notes
 - Threshold 9.5 is mission-closure level (see global QLoop protocol — higher domain threshold wins).

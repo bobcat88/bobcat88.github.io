@@ -2,46 +2,43 @@
 
 Turn one content library into any career deliverable. Edit content **once** in `../library/`; every output re-renders.
 
-## Two premium templates (by purpose) + ATS
-Master files (edit these, they're the canonical CVs):
-- `designs/cv-a.html` — **Dossier de compétences générique** (header band, multi-page ≤3 A4). The default `--variant premium` with **no offer**. For ESN / sociétés de portage / placement en indépendant: full 9-experience parcours with context + tech stack per mission.
-- `designs/cv-b.html` — **CV ciblé** (deep-aubergine sidebar, 1 A4). The `--variant premium` **with an offer**: tailored, 4 key experiences, offer keywords.
-- `designs/cv-ats.html` — **ATS CV** (single-column, selectable text, parser-safe, 1 A4).
-- `designs/data.js` — design-preview snapshot; **auto-regenerated** from `../library/` on every generic render (do not hand-edit).
-- `designs/base.css` — A4 page shell + print rules. Palette lives per-file (`:root`).
-- `templates/lettre.html` — cover letter (fills `{{OFFER_*}}` slots).
-- `templates/pitch.html` — Niveau 1 elevator one-pager.
-
-Palette: accent `#6e2b74`, sidebar `#34123a→#4c1d54`. Change in each file's `:root`.
-
-Other archetypes kept for reference: `designs/gallery2.html` (A,C,D,E,F).
+## Design System & Templates
+Master files (canonical executive navy system):
+- `designs/cv-a.html` — **Dossier de compétences générique** (executive navy header band, multi-page ≤3 A4/Letter). Default `--variant premium` with **no offer**.
+- `designs/cv-b.html` — **CV Executive** (executive single-column layout, ≤2 pages). Default `--variant premium` **with an offer**: tailored, up to 5 detailed experiences + `earlierExperience` chronology, offer keywords.
+- `designs/cv-ats.html` — **ATS CV** (single-column, selectable text, parser-safe, ≤2 pages, no photo).
+- `designs/data.js` — design-preview snapshot; auto-regenerated from `../library/` on generic FR runs.
+- `designs/base.css` — A4/Letter page shell + print rules.
+- `templates/lettre.html` — cover letter (1 page).
+- `templates/pitch.html` — elevator one-pager (1 page).
+- `archive/` — archived legacy templates kept for reference.
 
 ## Pieces
-- `../library/` — SSOT content (profile.json, skills.md, achievements.md, missions/, case-studies/).
-- `offers/` — incoming job descriptions (input).
-- `outputs/` — per-offer bundle: CV + LM + pitch + gap analysis.
-- `render.js` — render engine (Bun) — v1 TODO: emit cv-b/cv-ats from `library/` + offer.
-- `build-site.js` — `../library/case-studies.json` → `../case-studies.js` (case-study popups on the site).
-- `build-missions.js` — `../library/missions.json` → `../missions/missions-data.js` + `../missions/base.css` (per-mission dossier pages served locally at `/missions/?id=<key>`, bilingual, in-browser Download-PDF).
+- `../library/` — SSOT content (`profile.json`, `experience.json`, `skills.json`, `missions.json`, `case-studies.json`).
+- `application/` — symlink to private `career-applications` repo (`offer.md` + optional sibling `offer-profile.json`).
+- `render.js` — render engine (Bun) with Playwright PDF export & automated QA gate (`pdfinfo` + `pdftotext` + overflow + size check).
+- `tests/render.test.mjs` — `bun:test` unit & boundary test suite.
+- `build-site.js` — `../library/case-studies.json` → `../case-studies.js`.
+- `build-missions.js` — `../library/missions.json` → `../missions/missions-data.js`.
 
-## Usage (Bun)
+## Usage (`package.json` & Bun)
 ```bash
-bun factory/render.js --variant ats                 # generic ATS CV → cv/ats/
-bun factory/render.js --variant premium             # narrative CV  → cv/premium/
-bun factory/render.js --variant ats --offer factory/offers/acme.md   # tailored → outputs/acme/
-bun factory/render.js --variant ats --pdf           # also export A4 PDF
-bun factory/build-site.js                            # rebuild case-study popups
-bun factory/build-missions.js                        # rebuild per-mission dossier pages
+bun test                                 # run factory/tests/render.test.mjs
+bun run build:cv                         # generic FR & EN (ATS + Dossier) PDFs
+bun run build:site                       # rebuild case-study popups
+bun run build:missions                   # rebuild per-mission dossier pages
+bun run build:all                        # rebuild site + missions + generic CVs
+
+# Tailored application bundle (must resolve inside application/):
+bun factory/render.js --variant ats --offer application/<co>/<role>/offer.md --pdf
+bun factory/render.js --variant premium --offer application/<co>/<role>/offer.md --only cv,lm --paper letter --pdf
 ```
 
-## Output format
-A4 HTML → print-to-PDF (browser Ctrl-P, or Playwright headless via `--pdf`). No docx.
-ATS variant stays single-column / selectable-text so parsers extract cleanly.
-
-## Pick a design
-Open `designs/gallery2.html` → preview the archetypes (A,C,D,E,F) with real data. Chosen: A (Dossier générique) + B (CV ciblé).
-
-## Roadmap
-- v0 (now): profile.json injection, ATS template, design gallery.
-- v1: iterate `library/missions/*.md` into experience section; offer-keyword skill filtering.
-- v2: LM + pitch + gap-analysis bundle generation per offer.
+### CLI Flags
+- `--variant <ats|premium>`: CV variant (default `ats`).
+- `--offer <path>`: path to `offer.md` inside `application/` (enforces private-output boundary).
+- `--lang <fr|en>`: override language (default `offer.md` `lang:` or `fr`).
+- `--paper <a4|letter>`: paper size (default `offer.md` `paper:` or `a4`).
+- `--only <list>`: comma-separated subset: `cv`, `ats`, `lm`, `pitch`, `all`.
+- `--pdf`: export PDF via Playwright + run QA gate.
+- `--no-qa`: skip automated PDF QA gate.

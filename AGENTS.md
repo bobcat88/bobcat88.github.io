@@ -58,6 +58,6 @@ This repo is the **public career hub & CV factory** of Johan Proust (`bobcat88.g
 - Area labels: `area:ats`, `area:layout`, `area:factory`, `area:content`, `area:site`, `area:privacy`, `area:hygiene`.
 
 ## Workflow overrides
-- `origin` is private GitLab (`git@gitlab.com:johanproust/bobcat88.github.io.git`) where all code, issues, MRs, and work branches live.
+- `origin` is private GitLab (`https://gitlab.com/johanproust/bobcat88.github.io.git`) where all code, issues, MRs, and work branches live.
 - `github` is the public GitHub Pages deploy remote (`https://github.com/bobcat88/bobcat88.github.io`). Never push to `github` without passing all privacy checks and explicit human approval.
 - Project runtime is Bun (`bun test`) rather than npm.

@@ -1,0 +1,13 @@
+{
+  "name": "bobcat88-github-io",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "bun test factory/tests/render.test.mjs",
+    "precommit": "bun test factory/tests/render.test.mjs",
+    "build:site": "bun factory/build-site.js",
+    "build:missions": "bun factory/build-missions.js",
+    "build:cv": "bun factory/render.js --variant ats --pdf && bun factory/render.js --variant premium --pdf && bun factory/render.js --variant ats --lang en --pdf && bun factory/render.js --variant premium --lang en --pdf",
+    "build:all": "bun run build:site && bun run build:missions && bun run build:cv"
+  }
+}
