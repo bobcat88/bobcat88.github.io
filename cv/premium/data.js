@@ -63,28 +63,29 @@ window.CV_DATA = {
   "experience": [
     [
       "Business Partner IA",
-      "Crédit Mutuel Arkéa | Innovation et Data Office",
+      "Crédit Mutuel Arkéa | Division Data, IA & Innovation",
       "Sept. 2026 - Présent",
       "Brest",
       [
-        "Assurer le rôle d'interlocuteur unique entre les entités métier et l'IA Factory : qualification des cas d'usage, cadrage des besoins et suivi des engagements de livraison.",
-        "Piloter les revues hebdomadaires de portefeuille avec les directions de service et de département : levée des blocages, affectation des porteurs et jalons, suivi du respect des délais.",
-        "Cartographier le processus Business Partner IA de bout en bout (baseline validée oct. 2026) et concevoir un processus cible assisté par agents.",
-        "Concevoir et valider 14 skills d'agents IA réutilisables ainsi que 14 supports d'acculturation métier sur 121 scénarios de test en vue du déploiement pilote."
+        "Consolider la feuille de route IA du Groupe et assurer l'interface métiers / IT / IA Factory : clarification des besoins, pré-cadrage avec critères IA de confiance (ex ante) et suivi des engagements.",
+        "Collecter, classifier et trier par la valeur ~160 idées de cas d'usage Ops / IT via une matrice multicritère objective co-construite avec les métiers, aboutissant aux vagues prioritaires et premiers dossiers de pré-cadrage.",
+        "Piloter les revues hebdomadaires de portefeuille avec la direction (blocages, porteurs, jalons) et animer les relais IA, groupes d'acculturation et communautés de pratique.",
+        "Cartographier le processus Business Partner IA de bout en bout (baseline oct. 2026) et valider 14 skills d'agents IA réutilisables + 14 supports d'acculturation sur 121 scénarios avant pilote."
       ],
-      "Business Partner IA du service Data et IA Responsable, entre les entités métier et l'IA Factory.",
+      "Business Partner IA au sein du service Data et IA Responsable, à l'interface des métiers, de l'IT et de l'IA Factory.",
       [
         "Business Partnering IA",
-        "Qualification de cas d'usage",
+        "Priorisation de cas d'usage",
+        "Gouvernance & IA de confiance",
+        "Acculturation IA",
         "Skills d'agents IA",
-        "Cartographie de processus",
-        "Gouvernance"
+        "Cartographie de processus"
       ]
     ],
     [
       "PMO Stratégique / Business Analyst (Freelance)",
       "Crédit Mutuel Arkéa | Banque de Détail",
-      "Mars 2026 - Sept. 2026",
+      "Mars 2026 - Août 2026",
       "Brest",
       [
         "Cadre commun de qualification sur ~174 projets actifs répartis sur 3 niveaux de gouvernance du Plan stratégique (12-18 mois), alignant marketing, data, expérience client et process.",
@@ -300,6 +301,7 @@ window.CV_DATA = {
     [
       "AI & automatisation",
       [
+        "Business Partnering IA & priorisation de cas d'usage",
         "Conception d'agents IA personnels",
         "Intégration LLMs / MCP / prompt engineering",
         "Évaluation d'outillage & workflows IA",
@@ -363,6 +365,7 @@ window.CV_DATA = {
     "Data & KPI (dashboards, PowerBI)",
     "Administration systèmes (Linux/Windows)",
     "Conception & requêtage d'APIs REST",
+    "Business Partnering IA & priorisation de cas d'usage",
     "Conception d'agents IA personnels",
     "Intégration LLMs / MCP / prompt engineering",
     "Évaluation d'outillage & workflows IA",

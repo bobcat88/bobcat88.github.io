@@ -63,28 +63,29 @@ window.CV_DATA = {
   "experience": [
     [
       "AI Business Partner",
-      "Crédit Mutuel Arkéa | Innovation & Data Office",
+      "Crédit Mutuel Arkéa | Data, AI & Innovation Division",
       "Sep 2026 - Present",
       "Brest",
       [
-        "Serve as the single business-to-AI-Factory partner across Data & AI initiatives, qualifying use cases, framing requirements, and tracking delivery commitments for requesting business units.",
-        "Drive weekly portfolio governance reviews with service and department leadership, resolving blockers, assigning decision owners and target dates, and tracking schedule adherence.",
-        "Mapped the end-to-end AI business-partner workflow (baseline validated Oct 2026) and designed an agent-assisted target operating process.",
-        "Engineered and validated 14 reusable AI agent skills and 14 stakeholder enablement decks across 121 test scenarios ahead of pilot rollout."
+        "Consolidate the Group AI roadmap and bridge business units, IT, and the AI Factory: need clarification, Trusted AI (ex ante) upstream framing, and delivery commitment tracking.",
+        "Collected, structured, and scored ~160 Ops / IT use-case ideas by value using an objective multi-criteria matrix co-built with business teams, yielding priority waves and initial pre-scoping briefs.",
+        "Drive weekly portfolio governance reviews with leadership (blockers, owners, milestones) and facilitate entity AI relays, acculturation cohorts, and communities of practice.",
+        "Mapped the end-to-end AI Business Partner process (Oct 2026 baseline) and engineered 14 reusable AI agent skills + 14 enablement decks validated across 121 test scenarios ahead of pilot rollout."
       ],
-      "AI Business Partner in the Data & AI service, between business entities and the AI Factory.",
+      "AI Business Partner in the Data & Responsible AI service, bridging business units, IT, and the AI Factory.",
       [
         "AI Business Partnering",
-        "Use-case qualification",
-        "AI agent skills",
-        "Process mapping",
-        "Governance"
+        "Use-case prioritization",
+        "AI Governance & Trusted AI",
+        "AI Enablement",
+        "AI Agent Skills",
+        "Process mapping"
       ]
     ],
     [
       "Strategic PMO / Business Analyst (Freelance)",
       "Crédit Mutuel Arkéa | Retail Banking",
-      "Mar 2026 - Sep 2026",
+      "Mar 2026 - Aug 2026",
       "Brest",
       [
         "Built a shared qualification framework across ~174 active projects and 3 governance tiers for the strategic plan (12-18 months), aligning marketing, data, customer experience and process teams.",
@@ -300,6 +301,7 @@ window.CV_DATA = {
     [
       "AI & Automation",
       [
+        "AI Business Partnering & use-case prioritization",
         "Personal AI agent design",
         "LLM / MCP integration / prompt engineering",
         "AI tooling & workflow evaluation",
@@ -363,6 +365,7 @@ window.CV_DATA = {
     "Data & KPI (dashboards, Power BI)",
     "Systems administration (Linux/Windows)",
     "REST API design & querying",
+    "AI Business Partnering & use-case prioritization",
     "Personal AI agent design",
     "LLM / MCP integration / prompt engineering",
     "AI tooling & workflow evaluation",

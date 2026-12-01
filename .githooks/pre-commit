@@ -12,6 +12,7 @@ fi
 
 git diff --cached --check
 
-if [ -f "factory/tests/render.test.mjs" ] && command -v bun >/dev/null 2>&1; then
-  bun test factory/tests/render.test.mjs
+if [ -d "factory/tests" ] && command -v bun >/dev/null 2>&1; then
+  bun test factory/tests/
+  bun factory/build-site.js --check
 fi

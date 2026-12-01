@@ -179,7 +179,8 @@ ul.deliv li::before{ content:""; position:absolute; left:0; top:5.5pt; width:4pt
     if (m.note){ html += section(L("note"), '<div class="note-box">'+esc(tx(m.note))+"</div>"); }
 
     // Full dossier link (local, GitHub-served)
-    html += '<div class="full-dossier no-print"><a href="../cv/premium/cv-premium.html" target="_blank" rel="noopener">'+esc(L("fullDossier"))+' →</a></div>';
+    var cvHref = lang === "en" ? "../cv/premium-en/cv-premium.html" : "../cv/premium/cv-premium.html";
+    html += '<div class="full-dossier no-print"><a href="'+cvHref+'" target="_blank" rel="noopener">'+esc(L("fullDossier"))+' →</a></div>';
 
     document.getElementById("root").innerHTML = '<div class="page">'+banner+'<div class="body">'+html+"</div></div>";
   }

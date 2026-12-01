@@ -48,99 +48,186 @@
     "arkea-bp-ia": {
       "accent": "#ef4444",
       "title": {
-        "fr": "Business Partner IA — Innovation et Data Office",
-        "en": "AI Business Partner — Innovation & Data Office"
+        "fr": "Business Partner IA — Division Data, IA & Innovation",
+        "en": "AI Business Partner — Data, AI & Innovation Division"
       },
       "org": {
         "fr": "Crédit Mutuel Arkéa",
         "en": "Crédit Mutuel Arkéa"
       },
       "meta": {
-        "fr": "Sept. 2026 – Présent · Brest",
-        "en": "Sep 2026 – Present · Brest"
+        "fr": "Sept. 2026 – Présent · Brest · CDI",
+        "en": "Sep 2026 – Present · Brest · Permanent"
       },
       "situation": {
         "fr": [
-          "Rôle de Business Partner IA au sein du service Data et IA Responsable, en interface entre les entités métier et l'IA Factory.",
-          "Enjeu : qualifier les cas d'usage IA à forte valeur, structurer le pré-cadrage et fiabiliser les engagements de livraison."
+          "Rôle de Business Partner IA au sein du service Data et IA Responsable (Division Data, IA & Innovation), à l'interface des entités métier, des équipes IT, des instances de gouvernance et de l'IA Factory — de la maturation des besoins jusqu'au suivi de leur réalisation.",
+          "Enjeu : transformer la feuille de route IA du Groupe en déploiements priorisés par la valeur, conformes aux exigences d'IA de confiance et lisibles entre métiers, IT et direction — sans empiler des expérimentations isolées."
         ],
         "en": [
-          "AI Business Partner in the Data & Responsible AI service, bridging business entities and the AI Factory.",
-          "Challenge: qualify high-value AI use cases, structure upstream framing, and track delivery commitments."
+          "AI Business Partner in the Data & Responsible AI service (Data, AI & Innovation Division), bridging business units, IT teams, governance bodies, and the AI Factory — from early need maturation through delivery tracking.",
+          "Challenge: turn the Group AI roadmap into value-prioritized, trustworthy deployments that remain legible across business, IT, and executive leadership rather than fragmented experiments."
         ]
       },
       "objectives": {
         "fr": [
-          "Servir d'interlocuteur unique entre les entités métier et l'IA Factory.",
-          "Piloter les revues hebdomadaires de portefeuille et lever les blocages.",
-          "Cartographier le processus Business Partner IA de bout en bout et préparer le déploiement pilote."
+          "Consolider et tenir à jour la feuille de route globale IA du Groupe (cas d'usage, IA de confiance, conduite du changement, socle technologique) et préparer les instances de gouvernance (CODIR / COPIL).",
+          "Assurer le rôle d'interface unique entre entités métier, IT et IA Factory : clarifier les besoins, orienter les demandes, porter les priorités métier et suivre les engagements convenus.",
+          "Évaluer et trier objectivement par la valeur des portefeuilles volumineux d'initiatives opérationnelles (~160 idées de cas d'usage Ops / IT) avec les équipes métier.",
+          "Animer la relation avec les relais IA des entités, les groupes d'acculturation et les communautés de pratique pour faire circuler les retours terrain et partager les usages.",
+          "Cartographier le processus Business Partner IA de bout en bout et concevoir un outillage d'assistance par agents réutilisable en vue du déploiement pilote."
         ],
         "en": [
-          "Serve as the single business-to-AI-Factory partner across Data & AI initiatives.",
-          "Drive weekly portfolio governance reviews and resolve delivery blockers.",
-          "Map the end-to-end AI business-partner workflow and prepare pilot rollout."
+          "Consolidate and maintain the Group-wide AI roadmap (use-case rollout, Trusted AI, change management, tech foundation) and prepare governance boards (CODIR / COPIL).",
+          "Act as the single interface between business entities, IT teams, and the AI Factory: clarify needs, route requests, champion business priorities, and track delivery commitments.",
+          "Objectively score and prioritize high-volume operational use-case backlogs (~160 Ops / IT ideas) by business value together with domain teams.",
+          "Coordinate entity AI relays and facilitate AI exchanges through acculturation cohorts and communities of practice to share field needs and best practices.",
+          "Map the end-to-end AI Business Partner workflow and engineer reusable agent-assisted tooling ahead of pilot rollout."
         ]
       },
-      "actions": {
-        "fr": [
-          {
-            "heading": "Business Partnering & Gouvernance",
-            "bullets": [
-              "Qualification des cas d'usage, cadrage des besoins et suivi des engagements de livraison pour les entités demandeuses.",
-              "Animation des revues hebdomadaires de portefeuille avec la direction de service et de département."
-            ]
+      "actions": [
+        {
+          "h": {
+            "fr": "PMO de la feuille de route IA & gouvernance",
+            "en": "AI Roadmap PMO & Governance"
           },
-          {
-            "heading": "Outillage & Processus IA",
-            "bullets": [
-              "Cartographie E2E du processus Business Partner IA (baseline validée oct. 2026) et conception du processus cible assisté par agents.",
-              "Conception et validation de 14 skills d'agents IA réutilisables et 14 supports d'acculturation sur 121 scénarios de test."
+          "items": {
+            "fr": [
+              "Consolidation et tenue à jour de la feuille de route IA du Groupe sur ses quatre axes (déploiement des cas d'usage, IA de confiance, conduite du changement, socle technologique).",
+              "Pilotage des revues hebdomadaires de portefeuille et préparation des instances (CODIR, COPIL) : instruction des sujets, scénarios et préconisations, levée des blocages, affectation des porteurs et jalons.",
+              "Suivi des engagements de livraison pris avec l'IA Factory, représentation des intérêts des entités demandeuses et animation des bilans après livraison."
+            ],
+            "en": [
+              "Consolidated and maintained the Group AI roadmap across four pillars (use-case delivery, Trusted AI, change management, technology foundation).",
+              "Led weekly portfolio governance reviews and prepared leadership boards (Executive / Steering Committees): briefing notes, scenarios, recommendations, blocker resolution, owner and milestone tracking.",
+              "Tracked delivery commitments with the AI Factory, represented requesting business units, and ran post-delivery lessons-learned reviews."
             ]
           }
-        ],
-        "en": [
-          {
-            "heading": "Business Partnering & Governance",
-            "bullets": [
-              "Qualified use cases, framed requirements, and tracked delivery commitments for requesting business units.",
-              "Drove weekly portfolio governance reviews with service and department leadership."
-            ]
+        },
+        {
+          "h": {
+            "fr": "Qualification, priorisation par la valeur & pré-cadrage (Ops / IT)",
+            "en": "Value Prioritization & Upstream Framing (Ops / IT)"
           },
-          {
-            "heading": "AI Tooling & Process Design",
-            "bullets": [
-              "Mapped the end-to-end AI business-partner workflow (baseline validated Oct 2026) and designed an agent-assisted target process.",
-              "Engineered and validated 14 reusable AI agent skills and 14 stakeholder enablement decks across 121 test scenarios."
+          "items": {
+            "fr": [
+              "Collecte, structuration et classification d'environ 160 idées de cas d'usage métier pour les opérations IT via une matrice multicritère objective (valeur attendue, faisabilité, maturité des données, exposition aux risques) co-construite avec les métiers.",
+              "Tri explicite du portefeuille entre vagues prioritaires IA, sujets soumis à prérequis de données ou de gouvernance et chantiers relevant d'une automatisation déterministe, accompagné d'un tableau de bord analytique de priorisation.",
+              "Rédaction des premiers dossiers de pré-cadrage sur les cas d'usage prioritaires et orientation des demandes métier vers les équipes IT et IA compétentes pour faciliter leur prise en charge."
+            ],
+            "en": [
+              "Collected, structured, and classified ~160 business use-case ideas for IT operations using an objective multi-criteria scoring matrix (business value, feasibility, data readiness, risk exposure) co-built with business stakeholders.",
+              "Explicitly routed the backlog into prioritized AI waves, initiatives requiring data or governance prerequisites, and deterministic automation candidates, backed by an analytical prioritization dashboard.",
+              "Drafted initial upstream framing briefs for top-ranked use cases and directed business requests to the right IT and AI Factory teams for onboarding."
             ]
           }
-        ]
-      },
+        },
+        {
+          "h": {
+            "fr": "IA de confiance & analyses ex ante",
+            "en": "Trusted AI & Ex Ante Reviews"
+          },
+          "items": {
+            "fr": [
+              "Déploiement opérationnel des critères d'IA de confiance dans les analyses préalables des projets : finalité, valeur attendue, disponibilité et sensibilité des données, risques, supervision humaine, traçabilité et critères de succès pilote.",
+              "Formalisation des points de contrôle en amont du lancement afin de sécuriser l'explicabilité et le périmètre avant engagement de ressources techniques."
+            ],
+            "en": [
+              "Embedded Trusted AI criteria into pre-deployment project assessments: purpose, expected value, data readiness and sensitivity, risks, human oversight, traceability, and pilot success gates.",
+              "Standardized upstream verification checkpoints to clarify explainability, governance boundaries, and operating conditions before committing build capacity."
+            ]
+          }
+        },
+        {
+          "h": {
+            "fr": "Acculturation, relais IA & communautés de pratique",
+            "en": "Enablement, AI Relays & Communities of Practice"
+          },
+          "items": {
+            "fr": [
+              "Animation de la relation avec les relais IA des entités pour circulariser l'information, faire remonter les irritants métier et pré-qualifier les besoins en amont.",
+              "Organisation et facilitation d'échanges autour de l'IA via des groupes d'acculturation et de pratique afin d'aligner le vocabulaire métier, IT et gouvernance et de diffuser les retours d'usage."
+            ],
+            "en": [
+              "Partnered closely with entity AI relays to circulate portfolio updates, surface field pain points, and pre-qualify incoming demands.",
+              "Facilitated AI workshops and peer exchanges across acculturation groups and communities of practice to share practical usage patterns and keep business, IT, and governance aligned."
+            ]
+          }
+        },
+        {
+          "h": {
+            "fr": "Cartographie de processus & outillage Business Partner IA",
+            "en": "Process Mapping & AI Business Partner Tooling"
+          },
+          "items": {
+            "fr": [
+              "Cartographie de bout en bout du processus Business Partner IA (baseline validée oct. 2026) couvrant l'ensemble des flux d'information entre entités, IT, gouvernance et IA Factory, suivie de la conception d'un processus cible assisté par agents.",
+              "Conception et validation de 14 skills d'agents IA réutilisables (préparation de briefs, comptes rendus, suivi de portefeuille, analyse IA responsable, pré-cadrage) et de 14 supports d'acculturation métier sur 121 scénarios de test avant déploiement pilote."
+            ],
+            "en": [
+              "Mapped the end-to-end AI Business Partner operating workflow (baseline validated Oct 2026) across business, IT, governance, and AI Factory touchpoints, and modeled an agent-assisted target process.",
+              "Engineered and validated 14 reusable AI agent skills (briefing prep, structured minutes, portfolio tracking, Responsible AI screening, upstream framing) and 14 stakeholder enablement decks across 121 test scenarios ahead of pilot rollout."
+            ]
+          }
+        }
+      ],
       "results": {
-        "metrics": [
+        "table": [
           {
-            "label": { "fr": "Skills d'agents IA", "en": "AI agent skills" },
-            "value": { "fr": "14 skills validés sur 121 scénarios", "en": "14 skills validated across 121 scenarios" }
+            "k": { "fr": "Portefeuille priorisé (Ops / IT)", "en": "Prioritized Portfolio (Ops / IT)" },
+            "v": { "fr": "~160 idées classifiées par matrice multicritère objective avec les métiers (vagues prioritaires et premiers dossiers de pré-cadrage)", "en": "~160 ideas classified via objective multi-criteria matrix with business teams (priority waves and initial pre-scoping briefs)" }
           },
           {
-            "label": { "fr": "Processus E2E", "en": "E2E process" },
-            "value": { "fr": "Baseline validée oct. 2026", "en": "Baseline validated Oct 2026" }
+            "k": { "fr": "Gouvernance & acculturation", "en": "Governance & Enablement" },
+            "v": { "fr": "Feuille de route IA consolidée, revues hebdomadaires de portefeuille, suivi des engagements et animation des relais / communautés de pratique", "en": "Consolidated Group AI roadmap, weekly portfolio reviews, commitment tracking, and active AI relays & practice communities" }
+          },
+          {
+            "k": { "fr": "Processus E2E", "en": "End-to-End Process" },
+            "v": { "fr": "Baseline Business Partner IA validée (oct. 2026) et processus cible assisté par agents modélisé", "en": "AI Business Partner baseline validated (Oct 2026) and agent-assisted target process modeled" }
+          },
+          {
+            "k": { "fr": "Skills d'agents IA", "en": "AI Agent Skills" },
+            "v": { "fr": "14 skills réutilisables + 14 supports d'acculturation validés sur 121 scénarios de test (pré-pilote)", "en": "14 reusable skills + 14 enablement decks validated across 121 test scenarios (pre-pilot)" }
           }
-        ]
+        ],
+        "note": {
+          "fr": "Gains qualitatifs : grille d'arbitrage transparente co-construite avec les métiers, tri rigoureux entre IA et automatisation déterministe, alignement continu métiers-IT-gouvernance et capitalisation reproductible sur le rôle de Business Partner IA.",
+          "en": "Qualitative outcomes: transparent prioritization framework co-owned with business stakeholders, clear separation between AI and deterministic automation, continuous business-IT-governance alignment, and reusable AI Business Partner tooling."
+        }
       },
       "deliverables": {
         "fr": [
-          "Cartographie E2E du processus Business Partner IA et processus cible assisté par agents.",
-          "14 skills d'agents IA réutilisables et 14 supports d'acculturation métier."
+          "Matrice multicritère objective de classification (~160 idées Ops / IT), tableau de bord analytique et premiers dossiers de pré-cadrage.",
+          "Supports de revue hebdomadaire de portefeuille, synthèses d'instances (CODIR / COPIL) et suivi consolidé de la feuille de route IA.",
+          "Dispositif d'animation des relais IA et supports d'échanges pour les groupes d'acculturation et communautés de pratique.",
+          "Cartographie E2E du processus Business Partner IA (baseline oct. 2026) et architecture du processus cible assisté par agents.",
+          "Référentiel de 14 skills d'agents IA réutilisables et 14 présentations d'acculturation métier validés sur 121 scénarios de test."
         ],
         "en": [
-          "End-to-end AI Business Partner process map and agent-assisted target operating process.",
-          "14 reusable AI agent skills and 14 stakeholder enablement decks."
+          "Objective multi-criteria scoring matrix (~160 Ops / IT use-case ideas), analytical prioritization dashboard, and initial pre-scoping briefs.",
+          "Weekly portfolio review packs, governance board syntheses (Executive / Steering Committees), and consolidated Group AI roadmap tracking.",
+          "Entity AI relay coordination framework and facilitation materials for acculturation cohorts and communities of practice.",
+          "End-to-end AI Business Partner process map (Oct 2026 baseline) and agent-assisted target workflow architecture.",
+          "Repository of 14 reusable AI agent skills and 14 stakeholder enablement decks validated across 121 test scenarios."
         ]
       },
       "environment": {
-        "tools": { "fr": "Agents IA · LLM · MCP · Google Workspace", "en": "AI Agents · LLM · MCP · Google Workspace" },
-        "methods": { "fr": "Business Partnering IA · Cartographie de processus · Gouvernance portefeuille", "en": "AI Business Partnering · Process Mapping · Portfolio Governance" },
-        "skills": { "fr": "Qualification de cas d'usage · Gouvernance IA · Facilitation · Prompt Engineering", "en": "Use-case Qualification · AI Governance · Facilitation · Prompt Engineering" }
+        "tools": {
+          "fr": "Google Workspace · Jira · LikeC4 · Agents IA / LLM / MCP · Python / Dashboards analytiques",
+          "en": "Google Workspace · Jira · LikeC4 · AI Agents / LLM / MCP · Python / Analytical Dashboards"
+        },
+        "methods": {
+          "fr": "Business Partnering IA · PMO feuille de route · Priorisation multicritère · Analyse ex ante (IA de confiance) · Cartographie de processus · Animation de communautés",
+          "en": "AI Business Partnering · AI Roadmap PMO · Multi-criteria Prioritization · Ex Ante Review (Trusted AI) · Process Mapping · Community Facilitation"
+        },
+        "skills": {
+          "fr": "Qualification & pré-cadrage de cas d'usage · Gouvernance IA · Facilitation transverse · Conduite du changement · Acculturation IA · Prompt & Context Engineering",
+          "en": "Use-case Qualification & Framing · AI Governance · Cross-functional Facilitation · Change Management · AI Enablement · Prompt & Context Engineering"
+        }
+      },
+      "note": {
+        "fr": "Posture de Business Partner IA et de garant méthodologique — ni data scientist isolé, ni simple coordinateur : traduire les besoins opérationnels en cas d'usage objectivement priorisés, sécuriser l'IA de confiance en amont et outiller la gouvernance jusqu'au suivi de livraison.",
+        "en": "Positioned as strategic AI Business Partner and governance lead rather than isolated data scientist: translating operational pain points into objectively prioritized use cases, embedding Trusted AI upstream, and equipping governance through delivery tracking."
       }
     },
     "arkea": {
@@ -154,8 +241,8 @@
         "en": "Crédit Mutuel Arkéa (Freelance)"
       },
       "meta": {
-        "fr": "Mars 2026 – Sept. 2026 · Brest · Mission 7 mois",
-        "en": "Mar 2026 – Sep 2026 · Brest · 7-month engagement"
+        "fr": "Mars 2026 – Août 2026 · Brest · Mission 6 mois",
+        "en": "Mar 2026 – Aug 2026 · Brest · 6-month engagement"
       },
       "situation": {
         "fr": [

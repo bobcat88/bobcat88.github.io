@@ -74,15 +74,29 @@ Sectors maîtrisés : **Défense · Banque · Industrie · Digital**.
 
 ## PARCOURS PROFESSIONNEL
 
+### [[Credit Mutuel Arkea|Crédit Mutuel Arkéa]] · Business Partner IA — Division Data, IA & Innovation
+*Sept. 2026 – Présent · Brest (CDI)*
+[Dossier Mission](https://bobcat88.github.io/missions/index.html?id=arkea-bp-ia)
+
+**Situation** · Interface entre les entités métier, les équipes IT, la gouvernance et l'IA Factory au sein du service Data et IA Responsable, de la maturation des besoins jusqu'au suivi de réalisation sur la feuille de route IA du Groupe.
+
+**Action** · PMO de la feuille de route IA et préparation des instances (CODIR / COPIL) ; collecte, structuration et classification par la valeur de ~160 idées de cas d'usage Ops / IT via une matrice multicritère objective co-construite avec les métiers ; déploiement opérationnel des analyses ex ante d'IA de confiance ; animation des relais IA, groupes d'acculturation et communautés de pratique ; cartographie E2E du processus Business Partner IA (oct. 2026) et validation de 14 skills d'agents IA + 14 supports d'acculturation sur 121 scénarios avant pilote.
+
+**Résultat** · ~160 idées Ops / IT priorisées par vagues avec premiers dossiers de pré-cadrage ; feuille de route IA consolidée et suivi hebdomadaire des engagements ; baseline processus validée ; 14 skills d'agents réutilisables validés sur 121 scénarios de test (pré-pilote).
+
+**Stack** · Google Workspace · Jira · LikeC4 · Agents IA / LLM / MCP · Python · Gouvernance & IA de confiance.
+
+---
+
 ### [[Credit Mutuel Arkea|Crédit Mutuel Arkéa]] · PMO Stratégique / BA — Banque de Détail
-*Mars 2026 – Présent · Brest (Freelance — mission prévisionnelle 12-18 mois)*
+*Mars 2026 – Août 2026 · Brest (Freelance — mission 6 mois, Plan stratégique 12-18 mois)*
 [Dossier Mission](https://bobcat88.github.io/missions/index.html?id=arkea)
 
 **Situation** · Structuration d'un département Support au Développement post-réorganisation, en charge du Plan stratégique Banque de Détail (12-18 mois), avec besoin d'aligner marketing, data, expérience client et process & outils.
 
-**Action** · Cadre commun de qualification des initiatives ; standardisation documentaire (fiches, CR, supports comité) ; construction d'une application PMO sur Apps Script (Kanban, KPI, jalons, alertes, indicateurs santé info) ; POC ComitéAuto (génération automatique de comptes rendus depuis Workspace).
+**Action** · Cadre commun de qualification des initiatives (~174 projets actifs) ; standardisation documentaire (fiches, CR, supports comité) ; construction d'une application PMO sur Apps Script (Kanban, KPI, jalons, alertes, indicateurs santé info) ; POC ComitéAuto (génération automatique de comptes rendus depuis Workspace).
 
-**Résultat** · Gain capacitaire estimé **440 à 2 760 h/an** (~0,24 à 1,52 ETP), potentiel valorisé **31 à 135 k€/an** ; fiabilisation massive de l'information ; traçabilité des décisions ; effet plateforme (chaque usage branché augmente la valeur).
+**Résultat** · Gain capacitaire estimé à **440+ h/an** sur le socle PMO déployé (~174 projets actifs) ; fiabilisation massive de l'information ; traçabilité des décisions sur 3 niveaux de gouvernance ; effet plateforme.
 
 **Stack** · Google Workspace · Apps Script · HTML/CSS/JS · Sheets-as-DB · Docs automation.
 

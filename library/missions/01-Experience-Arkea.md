@@ -12,8 +12,8 @@ Up: [[Career - MOC]]
 
 # 🏦 PMO Stratégique / Business Analyst — Banque de Détail
 
-**[[Credit Mutuel Arkea|Crédit Mutuel Arkéa]]** (Freelance) · Mars 2026 – Sept. 2026 · Brest
-*Mission prévisionnelle 12-18 mois*
+**[[Credit Mutuel Arkea|Crédit Mutuel Arkéa]]** (Freelance) · Mars 2026 – Août 2026 · Brest
+*Mission 6 mois — Plan stratégique 12-18 mois*
 
 **Profil** : [Johan PROUST](mailto:johanproust@pm.me)
 **Dossier de compétences complet** : [01- Dossier de compétences](https://bobcat88.github.io/cv/premium/cv-premium.html)

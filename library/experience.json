@@ -5,48 +5,48 @@
     "endDate": null,
     "kind": "employment",
     "role": { "fr": "Business Partner IA", "en": "AI Business Partner" },
-    "company": { "fr": "Crédit Mutuel Arkéa | Innovation et Data Office", "en": "Crédit Mutuel Arkéa | Innovation & Data Office" },
+    "company": { "fr": "Crédit Mutuel Arkéa | Division Data, IA & Innovation", "en": "Crédit Mutuel Arkéa | Data, AI & Innovation Division" },
     "period": { "fr": "Sept. 2026 – Présent", "en": "Sep 2026 – Present" },
     "location": { "fr": "Brest", "en": "Brest" },
-    "context": { "fr": "Business Partner IA du service Data et IA Responsable, entre les entités métier et l'IA Factory.", "en": "AI Business Partner in the Data & AI service, between business entities and the AI Factory." },
+    "context": { "fr": "Business Partner IA au sein du service Data et IA Responsable, à l'interface des métiers, de l'IT et de l'IA Factory.", "en": "AI Business Partner in the Data & Responsible AI service, bridging business units, IT, and the AI Factory." },
     "selection": {
-      "proofWeight": 7,
+      "proofWeight": 9,
       "proofType": "solid",
-      "durationMonths": 3,
+      "durationMonths": 4,
       "recency": 10,
-      "themes": ["ai adoption", "artificial intelligence", "data", "banque", "banking", "gouvernance", "governance", "stakeholders", "parties prenantes", "roadmap", "feuille de route", "transformation", "automation", "enablement", "customer", "client", "cas d'usage", "use cases", "workflows", "tooling"],
-      "keywords": ["Business Partner IA", "AI business partner", "Business Partner", "artificial intelligence", "intelligence artificielle", "AI Factory", "IA Factory", "cas d'usage", "use cases", "adoption", "enablement", "stakeholders", "feuille de route", "roadmap", "pré-cadrage", "agent skills", "skills d'agents", "agents IA", "AI agents", "prompt", "context", "workflows", "Data Office", "gouvernance", "engagements", "relais IA", "Crédit Mutuel Arkéa", "customer", "post-sale", "best practices"]
+      "themes": ["ai adoption", "artificial intelligence", "data", "banque", "banking", "gouvernance", "governance", "stakeholders", "parties prenantes", "roadmap", "feuille de route", "transformation", "automation", "enablement", "customer", "client", "cas d'usage", "use cases", "workflows", "tooling", "priorisation", "prioritization", "matrice", "scoring", "acculturation", "communautés de pratique", "communities of practice", "IA de confiance", "trusted AI", "ex ante", "ops", "IT"],
+      "keywords": ["Business Partner IA", "AI business partner", "Business Partner", "artificial intelligence", "intelligence artificielle", "AI Factory", "IA Factory", "cas d'usage", "use cases", "adoption", "enablement", "stakeholders", "feuille de route", "roadmap", "pré-cadrage", "agent skills", "skills d'agents", "agents IA", "AI agents", "prompt", "context", "workflows", "Data Office", "gouvernance", "engagements", "relais IA", "Crédit Mutuel Arkéa", "customer", "post-sale", "best practices", "priorisation", "prioritization", "matrice", "scoring", "acculturation", "communautés de pratique", "communities of practice", "IA de confiance", "trusted AI", "ex ante", "ops", "IT"]
     },
-    "stack": { "fr": ["Business Partnering IA", "Qualification de cas d'usage", "Skills d'agents IA", "Cartographie de processus", "Gouvernance"], "en": ["AI Business Partnering", "Use-case qualification", "AI agent skills", "Process mapping", "Governance"] },
+    "stack": { "fr": ["Business Partnering IA", "Priorisation de cas d'usage", "Gouvernance & IA de confiance", "Acculturation IA", "Skills d'agents IA", "Cartographie de processus"], "en": ["AI Business Partnering", "Use-case prioritization", "AI Governance & Trusted AI", "AI Enablement", "AI Agent Skills", "Process mapping"] },
     "bullets": {
       "fr": [
-        "Assurer le rôle d'interlocuteur unique entre les entités métier et l'IA Factory : qualification des cas d'usage, cadrage des besoins et suivi des engagements de livraison.",
-        "Piloter les revues hebdomadaires de portefeuille avec les directions de service et de département : levée des blocages, affectation des porteurs et jalons, suivi du respect des délais.",
-        "Cartographier le processus Business Partner IA de bout en bout (baseline validée oct. 2026) et concevoir un processus cible assisté par agents.",
-        "Concevoir et valider 14 skills d'agents IA réutilisables ainsi que 14 supports d'acculturation métier sur 121 scénarios de test en vue du déploiement pilote."
+        "Consolider la feuille de route IA du Groupe et assurer l'interface métiers / IT / IA Factory : clarification des besoins, pré-cadrage avec critères IA de confiance (ex ante) et suivi des engagements.",
+        "Collecter, classifier et trier par la valeur ~160 idées de cas d'usage Ops / IT via une matrice multicritère objective co-construite avec les métiers, aboutissant aux vagues prioritaires et premiers dossiers de pré-cadrage.",
+        "Piloter les revues hebdomadaires de portefeuille avec la direction (blocages, porteurs, jalons) et animer les relais IA, groupes d'acculturation et communautés de pratique.",
+        "Cartographier le processus Business Partner IA de bout en bout (baseline oct. 2026) et valider 14 skills d'agents IA réutilisables + 14 supports d'acculturation sur 121 scénarios avant pilote."
       ],
       "en": [
-        "Serve as the single business-to-AI-Factory partner across Data & AI initiatives, qualifying use cases, framing requirements, and tracking delivery commitments for requesting business units.",
-        "Drive weekly portfolio governance reviews with service and department leadership, resolving blockers, assigning decision owners and target dates, and tracking schedule adherence.",
-        "Mapped the end-to-end AI business-partner workflow (baseline validated Oct 2026) and designed an agent-assisted target operating process.",
-        "Engineered and validated 14 reusable AI agent skills and 14 stakeholder enablement decks across 121 test scenarios ahead of pilot rollout."
+        "Consolidate the Group AI roadmap and bridge business units, IT, and the AI Factory: need clarification, Trusted AI (ex ante) upstream framing, and delivery commitment tracking.",
+        "Collected, structured, and scored ~160 Ops / IT use-case ideas by value using an objective multi-criteria matrix co-built with business teams, yielding priority waves and initial pre-scoping briefs.",
+        "Drive weekly portfolio governance reviews with leadership (blockers, owners, milestones) and facilitate entity AI relays, acculturation cohorts, and communities of practice.",
+        "Mapped the end-to-end AI Business Partner process (Oct 2026 baseline) and engineered 14 reusable AI agent skills + 14 enablement decks validated across 121 test scenarios ahead of pilot rollout."
       ]
     }
   },
   {
     "id": "arkea",
     "startDate": "2026-03",
-    "endDate": "2026-09",
+    "endDate": "2026-08",
     "kind": "freelance",
     "role": { "fr": "PMO Stratégique / Business Analyst (Freelance)", "en": "Strategic PMO / Business Analyst (Freelance)" },
     "company": { "fr": "Crédit Mutuel Arkéa | Banque de Détail", "en": "Crédit Mutuel Arkéa | Retail Banking" },
-    "period": { "fr": "Mars 2026 – Sept. 2026", "en": "Mar 2026 – Sep 2026" },
+    "period": { "fr": "Mars 2026 – Août 2026", "en": "Mar 2026 – Aug 2026" },
     "location": { "fr": "Brest", "en": "Brest" },
     "context": { "fr": "Direction d'un cadre commun de pilotage des initiatives du Plan stratégique en banque de détail.", "en": "Leading a shared steering framework for Retail Banking's strategic-plan initiatives." },
     "selection": {
       "proofWeight": 10,
       "proofType": "flagship",
-      "durationMonths": 7,
+      "durationMonths": 6,
       "recency": 9,
       "themes": ["banque", "strategie", "pmo", "business analysis", "data", "ai adoption", "gouvernance", "transformation", "automation", "outillage", "processus", "rituels", "adoption", "banking", "strategy", "governance", "dashboards", "monitoring"],
       "keywords": ["Crédit Mutuel Arkéa", "PMO stratégique", "Business Analyst", "Plan stratégique", "KPI", "jalons", "Apps Script", "POC IA", "gouvernance", "comités", "data", "outils", "processus", "rituels", "référentiels", "traçabilité", "adoption", "pilotage transverse", "dashboards", "data analysis", "monitoring"]

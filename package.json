@@ -3,8 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "bun test factory/tests/render.test.mjs",
-    "precommit": "bun test factory/tests/render.test.mjs",
+    "test": "bun test factory/tests/",
+    "check:site": "bun factory/build-site.js --check",
+    "precommit": "bun test factory/tests/ && bun run check:site",
     "build:site": "bun factory/build-site.js",
     "build:missions": "bun factory/build-missions.js",
     "build:cv": "bun factory/render.js --variant ats --pdf && bun factory/render.js --variant premium --pdf && bun factory/render.js --variant ats --lang en --pdf && bun factory/render.js --variant premium --lang en --pdf",

@@ -33,39 +33,62 @@ window.CASE_STUDIES = {
         "en": "Crédit Mutuel Arkéa · Sep 2026 → Present"
       },
       "role": {
-        "fr": "Business Partner IA — Innovation et Data Office",
-        "en": "AI Business Partner — Innovation & Data Office"
+        "fr": "Business Partner IA — Division Data, IA & Innovation",
+        "en": "AI Business Partner — Data, AI & Innovation Division"
       },
       "context": {
-        "fr": "Interface entre les entités métier et l'IA Factory au sein du service Data et IA Responsable.",
-        "en": "Bridging business entities and the AI Factory within the Data & Responsible AI service."
+        "fr": "Interface entre les entités métier, les équipes IT, la gouvernance et l'IA Factory au sein du service Data et IA Responsable, de la maturation des besoins au suivi de réalisation sur la feuille de route IA du Groupe.",
+        "en": "Bridging business entities, IT teams, governance bodies, and the AI Factory within the Data & Responsible AI service, from early need maturation through delivery tracking on the Group AI roadmap."
       },
       "problem": {
-        "fr": "Besoin de structurer la qualification des cas d'usage IA, le suivi des engagements de livraison et l'outillage du processus Business Partner.",
-        "en": "Need to structure AI use-case qualification, delivery commitment tracking, and Business Partner workflow tooling."
+        "fr": "Éviter la dispersion d'expérimentations IA non qualifiées : trier par la valeur un flux dense de demandes métier et IT, sécuriser les critères d'IA de confiance en amont, animer les relais métier et fiabiliser les engagements de livraison.",
+        "en": "Prevent scattered, unqualified AI experiments: score dense business and IT demand objectively by value, embed Trusted AI criteria upstream, coordinate entity AI relays, and track delivery commitments rigorously."
       },
       "approach": {
-        "fr": "Cartographie E2E du processus Business Partner IA (baseline validée oct. 2026), pilotage hebdomadaire du portefeuille et conception de 14 skills d'agents IA testés sur 121 scénarios.",
-        "en": "End-to-end AI Business Partner process mapping (baseline validated Oct 2026), weekly portfolio governance, and 14 AI agent skills validated across 121 test scenarios."
+        "fr": [
+          "PMO de la feuille de route IA & gouvernance : consolidation transverse (cas d'usage, IA de confiance, conduite du changement, socle tech) et revues hebdomadaires de portefeuille en CODIR / COPIL.",
+          "Collecte, structuration et priorisation par la valeur d'environ 160 idées de cas d'usage métier pour les opérations IT via une matrice multicritère objective co-construite avec les métiers.",
+          "Déploiement opérationnel des analyses ex ante d'IA de confiance et rédaction des premiers dossiers de pré-cadrage avant passage vers les équipes IT et l'IA Factory.",
+          "Animation des relais IA des entités, de groupes d'acculturation et de communautés de pratique pour circulariser l'information et harmoniser les pratiques.",
+          "Cartographie E2E du processus Business Partner IA (baseline oct. 2026) et validation de 14 skills d'agents IA + 14 supports d'acculturation sur 121 scénarios de test avant pilote."
+        ],
+        "en": [
+          "AI roadmap PMO & governance: consolidated the Group roadmap across four pillars (use cases, Trusted AI, change, tech foundation) and led weekly portfolio and executive board reviews.",
+          "Collected, structured, and scored ~160 business/Ops/IT use-case ideas by value via an objective multi-criteria matrix co-built with business stakeholders.",
+          "Embedded Trusted AI ex ante criteria and produced initial upstream framing briefs before routing requests to IT teams and the AI Factory.",
+          "Coordinated entity AI relays and facilitated acculturation groups and communities of practice to share field needs and align business, IT, and governance.",
+          "Mapped the end-to-end AI Business Partner process (Oct 2026 baseline) and validated 14 reusable AI agent skills + 14 enablement decks across 121 test scenarios ahead of pilot rollout."
+        ]
       },
       "results": {
-        "fr": "14 skills d'agents IA et 14 supports d'acculturation validés sur 121 scénarios en vue du déploiement pilote.",
-        "en": "14 AI agent skills and 14 enablement decks validated across 121 test scenarios ahead of pilot rollout."
+        "fr": [
+          "~160 idées de cas d'usage Ops / IT classifiées et triées par la valeur via une matrice multicritère objective, aboutissant aux vagues prioritaires et aux premiers dossiers de pré-cadrage.",
+          "Feuille de route IA du Groupe consolidée, revues hebdomadaires de portefeuille et suivi des engagements de livraison opérés avec les relais IA et communautés de pratique.",
+          "Processus Business Partner IA de bout en bout cartographié et validé (baseline oct. 2026), complété d'un processus cible assisté par agents.",
+          "14 skills d'agents IA réutilisables et 14 supports d'acculturation métier validés sur 121 scénarios de test en vue du déploiement pilote."
+        ],
+        "en": [
+          "~160 Ops / IT use-case ideas scored and prioritized by value via an objective multi-criteria matrix with business teams, yielding priority waves and initial pre-scoping briefs.",
+          "Consolidated Group AI roadmap, weekly portfolio governance reviews, delivery commitment tracking, and active AI relays & practice communities.",
+          "End-to-end AI Business Partner process mapped and validated (Oct 2026 baseline), paired with an agent-assisted target operating workflow.",
+          "14 reusable AI agent skills and 14 stakeholder enablement decks validated across 121 test scenarios ahead of pilot rollout."
+        ]
       },
       "stack": [
         "AI Business Partnering",
-        "Use-case Qualification",
-        "AI Agent Skills",
+        "Use-case Scoring Matrix",
+        "AI Governance & Trusted AI",
+        "AI Enablement",
         "Process Mapping",
-        "Governance"
+        "AI Agent Skills"
       ]
     },
     "arkea": {
       "accent": "#ef4444",
       "doc": "missions/index.html?id=arkea",
       "kicker": {
-        "fr": "Crédit Mutuel Arkéa · Mars 2026 → Sept. 2026",
-        "en": "Crédit Mutuel Arkéa · Mar 2026 → Sep 2026"
+        "fr": "Crédit Mutuel Arkéa · Mars 2026 → Août 2026",
+        "en": "Crédit Mutuel Arkéa · Mar 2026 → Aug 2026"
       },
       "role": {
         "fr": "PMO Stratégique & Business Analyst — Banque de Détail",
